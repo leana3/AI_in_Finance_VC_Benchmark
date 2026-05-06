@@ -18,7 +18,7 @@ This repository contains the code, data, and results for **YCBatch**, a benchmar
 
 ## Dataset
 
-2,165 Y Combinator startup profiles (W19–S22) with strict point-in-time features:
+2,165 Y Combinator startup profiles (W19-S22) with strict point-in-time features:
 - Name, one-liner, description (400 chars), industry, tags, team size, country, batch
 - Labels: `top_company` flag OR acquired OR public (IPO)
 - Positive rate: 17.7%
@@ -85,7 +85,7 @@ python run_experiments.py
 ```
 
 Evaluates GPT-OSS-120B, Claude Sonnet, Llama 3.1-8B on 500-startup subset.
-Estimated time: ~45–90 min per model. Total API cost: < $5.
+Estimated time: ~45-90 min per model. Total API cost: < $5.
 
 ### Step 3 - Run ML baselines
 
