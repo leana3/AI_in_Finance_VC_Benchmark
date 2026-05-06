@@ -70,7 +70,7 @@ pip install -r requirements.txt
 
 ## Reproducing Results
 
-### Step 1 — Set API keys
+### Step 1 - Set API keys
 
 ```bash
 export ANTHROPIC_API_KEY="sk-ant-..."
@@ -78,7 +78,7 @@ export CEREBRAS_API_KEY="csk-..."
 export OPENROUTER_API_KEY="sk-or-..."
 ```
 
-### Step 2 — Run LLM evaluations
+### Step 2 - Run LLM evaluations
 
 ```bash
 python run_experiments.py
@@ -87,7 +87,7 @@ python run_experiments.py
 Evaluates GPT-OSS-120B, Claude Sonnet, Llama 3.1-8B on 500-startup subset.
 Estimated time: ~45–90 min per model. Total API cost: < $5.
 
-### Step 3 — Run ML baselines
+### Step 3 - Run ML baselines
 
 ```bash
 python run_baselines.py       # TF-IDF baselines (full dataset)
@@ -96,7 +96,7 @@ python run_sbert_baseline.py  # SBERT + Logistic Regression
 python run_bert_baseline.py   # TinyBERT fine-tuned (~6 min CPU)
 ```
 
-### Step 4 — Run bridging experiments
+### Step 4 - Run bridging experiments
 
 ```bash
 python run_temperature_scaling.py   # Temperature scaling
@@ -104,7 +104,7 @@ python run_hybrid_ranker.py         # Rank aggregation (alpha* = 1.00)
 python run_additional_experiments.py # LambdaMART + calibration methods
 ```
 
-### Step 5 — Regenerate figures
+### Step 5 - Regenerate figures
 
 ```bash
 python regenerate_figures.py  # All 6 figures from results/
@@ -161,4 +161,4 @@ All models evaluated at temperature = 0, zero-shot.
 
 ## License
 
-CC BY 4.0 — see [LICENSE](LICENSE)
+CC BY 4.0 - see [LICENSE](LICENSE)
