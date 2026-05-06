@@ -1,0 +1,7 @@
+model_a,model_b,p_value,sig
+gpt-oss-120b,claude-sonnet,0.0,***
+gpt-oss-120b,llama3.1-8b,1.1102230246251565e-16,***
+gpt-oss-120b,random-baseline,0.0,***
+claude-sonnet,llama3.1-8b,0.022765968903080136,*
+claude-sonnet,random-baseline,4.582856176438277e-06,***
+llama3.1-8b,random-baseline,7.369941323887019e-10,***

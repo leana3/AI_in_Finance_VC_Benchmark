@@ -1,0 +1,2 @@
+model,accuracy,auroc,brier,ndcg@10,precision@10,ece,ndcg_ci,ece_ci
+TinyBERT (fine-tuned),0.764,0.6344354335620711,0.22354533563793427,0.14201905717762703,0.2,0.38440764302015307,"[0.000,0.368]","[0.359,0.407]"

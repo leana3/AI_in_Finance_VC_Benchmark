@@ -1,0 +1,4 @@
+model,acc_famous,acc_obscure,n_famous
+gpt-oss-120b,1.0,0.8917835671342685,1
+claude-sonnet,1.0,0.6713426853707415,1
+llama3.1-8b,1.0,0.7194388777555111,1

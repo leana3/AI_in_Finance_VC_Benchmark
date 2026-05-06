@@ -1,0 +1,16 @@
+model_a,model_b,p_value,sig
+gpt-oss-120b,claude-sonnet,0.0,***
+gpt-oss-120b,llama3.1-8b,0.0,***
+gpt-oss-120b,logistic_regression,0.0126,*
+gpt-oss-120b,random_forest,0.0139,*
+gpt-oss-120b,xgboost,0.6171,n.s.
+claude-sonnet,llama3.1-8b,0.0228,*
+claude-sonnet,logistic_regression,0.0,***
+claude-sonnet,random_forest,0.0,***
+claude-sonnet,xgboost,0.0,***
+llama3.1-8b,logistic_regression,0.0,***
+llama3.1-8b,random_forest,0.0,***
+llama3.1-8b,xgboost,0.0,***
+logistic_regression,random_forest,0.0,***
+logistic_regression,xgboost,0.0375,*
+random_forest,xgboost,0.0004,***

@@ -1,0 +1,4 @@
+model,T_star,ece_before,ece_after,ece_reduction_pct,ndcg_before,ndcg_after,ndcg_change
+GPT-OSS-120B,5.0,0.597,0.458,23.3,0.469,0.469,0.0
+Claude Sonnet,5.0,0.607,0.462,23.9,0.727,0.727,0.0
+Llama 3.1-8B,0.2,0.379,0.255,32.8,0.801,0.801,0.0

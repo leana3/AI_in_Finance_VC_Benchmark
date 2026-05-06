@@ -1,0 +1,501 @@
+name,batch,true_label,prediction,confidence
+Spoken,S21,0,0,0.65
+Sarus,W22,1,0,0.65
+Pandai,S21,0,0,0.65
+R.care,W21,0,0,0.65
+Ahazou,S21,0,0,0.65
+Reality Defender,W22,0,1,0.82
+Multiverse,W20,0,0,0.65
+Finantier,W21,0,1,0.72
+Trendex - We Tokenize Talent,S22,0,0,0.65
+Livedocs,W22,0,0,0.65
+Material Depot,W22,0,0,0.65
+Airtrain AI,S22,0,0,0.65
+Landed,W19,0,0,0.65
+trii,S21,0,0,0.65
+WorldQL,W22,0,0,0.65
+Slapdash,W19,1,0,0.65
+SpaceRyde,W19,0,0,0.65
+Thera,S22,0,0,0.65
+Fleek,W22,0,1,0.72
+Gym Class - by IRL Studios,W22,0,0,0.65
+GovDash,W22,0,0,0.65
+Compra Rápida,W22,0,0,0.65
+Clupp,W22,0,0,0.65
+Epinoma,S21,0,0,0.65
+Yotta,S20,0,0,0.65
+Replo,S21,0,1,0.72
+"MedPiper Technologies, Inc",S20,0,1,0.72
+Actiondesk,S19,1,0,0.65
+Compose.ai,W21,0,1,0.82
+Broccoli AI,W22,0,0,0.65
+ClearMix,S20,0,0,0.72
+Milk Video,W21,0,0,0.72
+Aura Vision,W19,0,0,0.65
+Eclipse Foods,W19,0,1,0.82
+marketfeed,S21,0,0,0.65
+Cisterna Biologics,S22,0,0,0.65
+Membo,S21,0,0,0.7
+Ivella,S21,0,0,0.65
+Goodkind,S21,1,0,0.65
+Inspectify,S20,0,0,0.65
+Fieldproxy,W22,0,0,0.65
+Powerhouse AI,W22,0,0,0.65
+Seaflight Technologies,S22,0,0,0.65
+Dripos,S20,0,0,0.65
+Per Diem,W21,0,0,0.65
+Gas Pos,W20,0,0,0.65
+Breadcrumbs.io,S21,0,0,0.65
+Letter,S20,0,0,0.65
+Rutter,S19,0,1,0.82
+Neosync,S22,0,0,0.65
+Parade,S20,0,0,0.65
+nsave,S22,0,0,0.65
+Orderli,S21,0,0,0.65
+Explo,W20,0,1,0.72
+Seawise Capital,W19,1,0,0.65
+KeyDB,S20,1,0,0.65
+Tough Commerce,W20,0,0,0.65
+LSK Technologies,S20,1,0,0.65
+Cocoon,W19,1,0,0.72
+Terrasoft,W20,0,0,0.65
+Gather,S19,0,1,0.82
+Balto,W19,1,1,0.95
+Deskimo,S21,0,0,0.65
+Short Story,S19,0,1,0.85
+Gordian Software,W19,0,1,0.72
+Fig,S20,1,0,0.65
+Simplifyd Systems,W22,0,0,0.65
+Spice Data,S19,0,0,0.65
+Abatable,S21,0,0,0.65
+Drivingforce,W22,0,0,0.65
+Foreword,S20,0,0,0.72
+Finku,W22,0,0,0.65
+TAG,S21,0,1,0.72
+Zorba,W22,0,0,0.65
+Djamo,W21,0,1,0.82
+Legacy,S19,0,1,0.82
+Aviator,S21,0,0,0.65
+Sable,S19,1,1,0.72
+Blacktop Hoops by Vinci Games,S22,0,0,0.65
+Laguna,W20,0,0,0.65
+Bouncer,S19,1,0,0.65
+Relay Health,S22,0,0,0.65
+Wand Solar,S22,0,0,0.65
+AI Insurance,W19,0,0,0.65
+Bloom,W21,0,0,0.65
+EARTH AI,S19,0,1,0.72
+Upflow,W20,0,1,0.82
+OneSchema,S21,0,1,0.72
+Rejoy Health,W21,0,0,0.65
+Activepieces,S22,0,0,0.65
+Million Marker,S19,0,0,0.65
+Flowly,S21,0,0,0.65
+Axle Health,W21,0,0,0.65
+Tandem,S19,0,0,0.65
+Vizzly,S22,1,0,0.65
+Homestead,W20,0,0,0.65
+Pippin / Rent the Backyard,S19,0,1,0.72
+Humane Genomics,S21,0,0,0.65
+SkyLink,W22,0,0,0.65
+Shape,S21,0,0,0.65
+Apartio,W20,0,0,0.72
+Aleph,S21,0,1,0.72
+Machine26,W21,0,0,0.65
+DirectShifts,S19,0,1,0.72
+Fondeadora,W20,0,1,0.82
+Flextock,W21,0,0,0.65
+Emerge Career,S22,0,0,0.72
+Revery AI,S21,0,0,0.65
+Azuki,W22,0,0,0.65
+Moving Parts,S21,0,0,0.65
+Nino Foods,S21,0,1,0.72
+Trella,S19,0,1,0.72
+Hyper Online,S20,0,0,0.72
+Chariot,S22,0,0,0.65
+Champ,S22,0,1,0.72
+Monterey AI,S22,1,1,0.72
+Catena Biosciences,S21,0,0,0.65
+Serinus Biosciences,S22,0,0,0.65
+Complif,W22,0,1,0.72
+Aldara,S22,0,0,0.65
+Squire.ai,S21,0,0,0.65
+Lume,S20,0,0,0.3
+Avo,W19,0,0,0.65
+Avion,W20,0,0,0.65
+Trusty,W22,0,0,0.65
+Telmai,S21,0,0,0.65
+Coverage Cat,S22,0,0,0.65
+Taktile,S20,0,1,0.72
+Pesto,W21,0,0,0.65
+Playground,S19,0,1,0.82
+FIRST,W19,0,0,0.65
+Impossible Metals,W22,0,1,0.72
+FlutterFlow,W21,0,1,0.85
+CoLab,S19,0,1,0.82
+Gaiia,W21,0,0,0.65
+Truva,S22,0,0,0.65
+Float,S21,0,0,0.65
+SprintAI,W20,0,0,0.65
+Ello,W20,0,1,0.72
+Cellbyte,W22,0,0,0.65
+Capture,W19,0,0,0.65
+Elevate (formerly Bloom),W22,0,0,0.65
+Charge Robotics,S21,0,1,0.72
+EduRev,W20,0,0,0.65
+voize,W22,0,1,0.72
+Orca,W22,0,0,0.65
+Avalanche,W19,0,0,0.72
+ilumadata,S22,0,0,0.65
+Scratch Data,S21,0,0,0.65
+Pyroscope,W21,1,1,0.72
+Zumo Labs,W20,0,0,0.65
+Emerge Tools,W21,0,1,0.72
+Astek Diagnostics,S21,0,0,0.65
+Feather,S22,0,0,0.65
+The Mercer Club,W20,0,0,0.72
+Supertone,W22,0,0,0.72
+Safepay,S20,0,0,0.65
+Pasito,S22,0,0,0.65
+Keyri,S21,1,0,0.65
+Relate,S22,0,0,0.65
+Touch and Pay Technologies Limited,W22,0,0,0.65
+Airhart Aeronautics,S22,0,0,0.65
+Rivia.AI,S21,0,0,0.65
+Ordinary Seafood,S22,0,0,0.65
+Green Canopy NODE,S19,0,0,0.65
+Pair Team,S19,0,1,0.72
+Strong Compute,W22,0,1,0.82
+Hive Health,S21,0,0,0.65
+SNAB,W22,0,0,0.65
+Wyndly,W21,0,0,0.65
+Gonddo,W21,0,0,0.65
+Fathom,W21,0,1,0.82
+StayQrious,W20,0,0,0.65
+Zynq,W20,0,0,0.65
+Houm,W21,0,1,0.85
+Nestybox,S20,1,1,0.72
+Logarithm Labs,W20,0,0,0.65
+Kraftful,S19,0,1,0.72
+Tuva Health,W22,0,0,0.65
+Sleek,S21,0,0,0.65
+Payload,S22,1,1,0.72
+Cortex,W20,0,1,0.85
+Enable Us,W21,1,1,0.95
+BeWell Digital,W21,0,0,0.65
+True3D,W21,0,0,0.65
+Storylane,S21,0,1,0.72
+PINA,W22,0,0,0.65
+Traverse Technologies,W19,0,0,0.65
+FamPay,S19,0,1,0.82
+Orbiter,W20,0,0,0.65
+Power to the Brand,W22,0,0,0.65
+GoLinks,W19,0,1,0.82
+CoffeeAI,W22,0,0,0.65
+Trestle Biotherapeutics,W21,0,0,0.65
+WareIQ,S20,0,1,0.72
+Finch,S20,0,1,0.82
+Cardda,W22,0,0,0.65
+Coupl,S22,0,0,0.65
+Stairs Financial,W22,0,0,0.65
+Rehook.ai,W22,0,0,0.65
+Asher Bio,S19,0,0,0.65
+BuildBuddy,W20,0,1,0.72
+Bueno Finance,W21,1,0,0.65
+Vobi,W22,0,0,0.65
+Coco Wallet,S19,0,0,0.65
+violet,S19,0,0,0.65
+Filadd,S21,0,0,0.65
+Synder,S21,0,0,0.65
+Tablevibe,S21,0,0,0.65
+Evoly,S22,0,0,0.65
+Angle Health,W20,0,1,0.82
+Porter,S20,0,1,0.72
+Nasdisc,S21,1,0,0.72
+Postscript,W19,0,1,0.85
+Evidently AI,S21,0,1,0.78
+Slingshot,S22,0,0,0.65
+Boya,W22,0,0,0.65
+Fogbender,W22,0,0,0.65
+Typedream,W20,1,0,0.65
+Inflow,S21,0,0,0.65
+Morada Uno,W21,0,0,0.65
+Remedial Health,W22,0,1,0.82
+Secoda,S21,0,1,0.78
+"Origami Therapeutics, Inc.",W22,0,0,0.65
+CoreCare,S20,0,0,0.65
+Letterdrop,W20,0,0,0.65
+Demodesk,W19,0,1,0.72
+buildspace,S20,0,1,0.85
+Hydra,W22,0,1,0.72
+EPIC AEROSPACE,S19,0,0,0.65
+Massdriver,W22,0,0,0.65
+Tupelo,W21,0,0,0.65
+AudioFocus,S19,0,0,0.65
+Factored Quality,W20,0,0,0.65
+trebu,S22,0,0,0.65
+Ponyrun,W22,0,0,0.65
+Chorus Sleep,W21,0,0,0.72
+Landeed,S22,0,0,0.65
+Lovd,W21,0,0,0.85
+Ten Lives,S22,0,0,0.65
+Mudafy,S19,0,0,0.65
+Hyperseed,S21,0,0,0.65
+Welcome,W20,0,1,0.72
+Drapr,S20,1,0,0.65
+Parrot Software 🦜,S20,0,1,0.72
+Microverse,S19,0,0,0.65
+Unravel Carbon,W22,0,1,0.72
+Preclusio,S19,0,0,0.65
+Deel,W19,1,1,0.95
+Cash Flow Portal,W22,0,0,0.65
+Ruth Health,S21,0,0,0.65
+Nullstone,W22,0,0,0.65
+Atrato,W21,0,1,0.72
+Promakhos Therapeutics,S21,0,0,0.65
+Dashworks,W20,1,0,0.65
+Moons,W20,0,1,0.72
+BotBuilt,W21,0,0,0.65
+Pensil,W21,0,0,0.65
+Query Vary,W22,0,0,0.65
+Maple Materials (fka Saratoga Energy),W19,0,0,0.65
+Moni,W22,0,0,0.65
+Mage,W19,0,0,0.72
+Canix,S19,0,1,0.72
+ToDesktop,W20,0,0,0.65
+Nabis,W19,0,1,0.85
+Accord,W20,0,1,0.72
+Quindar,S22,0,1,0.72
+Rosebud Biosciences,W22,0,0,0.65
+Pillar,S21,0,0,0.65
+Gridware,W21,0,1,0.72
+Mystic,W21,0,1,0.82
+SnapTrade,W22,0,1,0.72
+Fitia,S21,0,0,0.65
+CARUPI,W20,0,0,0.65
+Dr. Treat,S22,0,0,0.65
+Ramani,W20,0,1,0.72
+Popl,W21,0,0,0.65
+AOA Dx,S21,0,1,0.82
+PopSQL,S19,1,0,0.65
+Chowdeck,S22,0,0,0.65
+Arintra,W22,0,1,0.72
+Pursuit,W22,0,0,0.65
+Arpeggio Bio,S19,0,1,0.72
+Carbonfact,S21,0,0,0.65
+BrioHR,W21,0,0,0.65
+SwiftSku,W21,0,0,0.65
+hoop.dev,W21,0,0,0.65
+Tola,W22,0,0,0.65
+Vouch,S19,0,1,0.85
+HireSweet,W20,0,0,0.65
+Cotera,W22,0,0,0.65
+Sonar,S20,0,0,0.65
+Mach9,S21,0,1,0.72
+Courier,S19,0,1,0.82
+Contalink,S21,0,0,0.65
+Odeko,S19,1,1,0.85
+RTHM,W22,0,0,0.65
+H1,W20,0,1,0.85
+Integrated Reasoning,S22,0,0,0.65
+adyn,S20,0,1,0.72
+CUTR,W22,0,0,0.65
+Awtomic,S20,0,0,0.65
+GuruHotel,W20,0,1,0.78
+Udhaar App,W21,0,0,0.65
+Riya Collective,W20,0,0,0.65
+Geosite,W19,1,1,0.72
+Omni,S20,1,0,0.65
+Rosebud AI,S19,0,0,0.65
+Alokai,W21,0,1,0.82
+zingbus,W21,0,0,0.65
+Swipe,S21,0,1,0.82
+Stably AI,W22,0,0,0.65
+Homebase,W21,0,0,0.65
+HyperGlue,W21,1,0,0.65
+BlackOakTV,S21,0,0,0.7
+Ankr Health,W22,0,0,0.65
+Buoyant Aero,S21,0,0,0.72
+Orbillion Bio,W21,0,0,0.65
+Bimaplan,W21,0,0,0.65
+SiPhox Health,S20,0,1,0.82
+Index,S19,0,0,0.65
+Lightmeter,W22,0,0,0.72
+The Breakaway,S21,0,0,0.72
+AtoB,S20,0,1,0.82
+Datree,W20,0,1,0.72
+Tailor,S22,0,0,0.65
+Tensil,S19,0,0,0.65
+Carbon Crusher,W22,0,0,0.65
+CareerTu,W19,0,0,0.65
+Avion School,W21,0,0,0.65
+Dagger,W19,0,1,0.82
+Magic,S22,0,0,0.65
+Lamin,S22,0,0,0.65
+Sequence Bio,S19,0,1,0.82
+R2,W21,0,1,0.82
+DigiBuild,S21,0,0,0.65
+OlaClick,W21,0,0,0.65
+"Volta Labs, Inc.",W19,0,1,0.82
+Docbot,W19,1,0,0.85
+Durioo,W22,0,0,0.65
+AgendaPro,W21,0,1,0.72
+Avocademy,W22,0,0,0.65
+Onboard.io,W22,0,0,0.65
+Revenir,W20,0,0,0.65
+Maroo,S21,0,0,0.65
+Genomelink,S21,0,0,0.65
+SigmaOS,S21,0,0,0.65
+Eternal,W20,1,0,0.65
+Reshape Biotech,W21,0,1,0.82
+Overfit,S20,0,0,0.65
+Kiwi Biosciences,S21,0,0,0.65
+Belvo,W20,0,1,0.85
+Garage,S22,0,1,0.72
+Strac,W22,0,1,0.72
+Atomic Industries,W21,0,1,0.82
+Feroot Security,W21,0,1,0.72
+Outfit,W21,0,0,0.72
+Koala,W22,0,0,0.65
+Workpay,W20,0,1,0.72
+CoVerified,W21,0,0,0.65
+Gigs Live,W21,0,0,0.72
+HENRY,S20,0,1,0.82
+Palitronica Inc,W22,0,0,0.65
+Workbase,S20,1,0,0.65
+Trela,W21,0,1,0.72
+Lifecast,W22,0,0,0.65
+Elementary,W22,0,1,0.72
+Aragorn AI,S22,0,0,0.65
+FlyCode,S22,0,0,0.65
+Fingo Africa,S21,0,0,0.65
+Flowdash,W20,1,0,0.65
+Potion,S21,0,0,0.65
+SafeBeat,S21,0,0,0.65
+PayCrunch,W22,0,0,0.65
+Rownd,W22,0,0,0.65
+WeatherCheck,W19,0,0,0.65
+Carbon-12 Labs,W20,0,0,0.65
+Metamanagement,S20,0,0,0.72
+Ole,W22,0,0,0.65
+Flair Labs,S22,0,0,0.65
+PostEra,W20,0,1,0.85
+Phase Biolabs,W22,0,0,0.65
+Vecindario,W22,0,1,0.72
+Dayra,W21,0,0,0.65
+Array Labs,S22,0,1,0.72
+TransAstra Corporation,S21,0,1,0.72
+Pashi,W20,0,0,0.65
+Reviving Mind,W22,0,0,0.65
+Together Software,S19,1,0,0.65
+Legion Health,S21,0,1,0.72
+Brown Foods,W22,0,0,0.65
+Perceptive Technologies,W20,0,1,0.82
+Prequel,W21,0,0,0.65
+Aklimate,W22,0,0,0.65
+Lunatic,W21,0,0,0.65
+CodeCrafters,S22,0,0,0.65
+Kopa,W19,0,0,0.65
+AvairSense,W22,0,0,0.65
+Linkana,W20,0,0,0.65
+Nextmv,W20,0,1,0.72
+Hutsy,S19,0,0,0.72
+BrainKey,W19,0,0,0.65
+Basement,W19,0,0,0.8
+Customily,S21,0,0,0.65
+Zoltar Labs,S22,0,0,0.65
+Arc,W22,0,1,0.82
+LineLeap,S19,0,0,0.65
+Wagetap,W22,0,0,0.65
+SoloSuit,W21,0,0,0.65
+Firstbase.io,W21,0,1,0.82
+Visly,W19,1,0,0.65
+Glimpse,W20,1,0,0.7
+Powerdocs,W22,0,0,0.65
+WeReno,W22,0,0,0.65
+Juicebox,S22,0,0,0.65
+Spenmo,S20,0,1,0.82
+InpharmD,W21,0,0,0.65
+SigNoz,W21,0,1,0.82
+Gullak Money,S22,0,0,0.65
+Globe,W19,0,0,0.65
+Mindee,W21,0,1,0.82
+Prospa,W21,0,1,0.82
+Isabl,W20,0,0,0.65
+Wondercraft,S22,0,1,0.72
+Tuesday,W22,0,0,0.65
+TRM Labs,S19,0,1,0.85
+Byte Kitchen,S21,0,0,0.65
+ElectroNeek,W20,0,1,0.82
+Pyrls,W22,0,0,0.65
+Protobase,W20,0,0,0.72
+Reploy,S20,0,0,0.65
+ShopMyGPT.com,S21,0,0,0.65
+InterPrime,W19,1,0,0.65
+Stream,S22,0,0,0.65
+Ollama,W21,0,1,0.85
+Zaraz,W20,1,1,0.85
+InstaKin,S21,0,0,0.65
+Datafold,S20,0,1,0.72
+Abacum,W21,0,1,0.82
+Redbird,W22,0,0,0.65
+TechBiz,W21,1,0,0.65
+Gradia Health,W21,0,0,0.65
+Treinta,W21,0,1,0.72
+EthosX,S22,0,0,0.65
+Adni,S21,0,0,0.65
+Waterplan,S21,0,1,0.72
+Estoca,W21,0,1,0.72
+Alltruists,W21,0,0,0.8
+Finlens,W20,0,0,0.65
+UpEquity,S19,0,1,0.72
+Hirebolt,S21,0,0,0.65
+Farmako Healthcare,S20,0,0,0.65
+Voosh,W21,0,0,0.65
+Fintoc,W21,0,1,0.72
+Measured,W21,0,0,0.65
+Paces,S22,0,1,0.72
+Aden,W20,0,0,0.65
+Kalshi,W19,0,1,0.85
+Novatr,S21,0,0,0.65
+Operator Labs,W20,0,0,0.65
+Dreamerly,S21,0,0,0.72
+Notabene,S20,0,1,0.78
+Bensen,W19,0,0,0.7
+Odin,S19,0,0,0.8
+Baubap,S21,0,1,0.82
+Spire Law,W19,0,0,0.65
+Healthlane,W20,0,0,0.65
+VenoStent,S20,0,0,0.65
+Logica,W21,0,0,0.65
+Stackup,S22,0,0,0.65
+Platypus,W21,0,0,0.65
+Cadence,W20,0,0,0.72
+AccessOwl,S22,0,0,0.65
+Mendel,W21,0,0,0.65
+Inito,W19,0,1,0.72
+Zippi,S19,0,0,0.65
+CashBook,W21,0,0,0.65
+UPchieve,W21,0,0,0.65
+Shipmates,S22,0,0,0.65
+Terra API,W21,0,1,0.72
+Flow,S19,0,0,0.72
+CrediBook,W22,0,1,0.72
+mutable.ai,W22,1,0,0.65
+Luable,S21,0,0,0.65
+Kamion,S22,0,0,0.65
+ZeroDown,W19,1,0,0.65
+SolStar,S22,0,0,0.72
+Pahamify,W20,0,0,0.65
+Levers,S22,0,0,0.65
+Scispot,S21,0,0,0.65
+Artemis Search,S22,0,0,0.65
+Pana,S22,0,0,0.65
+PromptLoop,W22,0,0,0.65
+Apero Health,S19,0,0,0.65
+"Zitara Technologies, Inc.",S20,0,1,0.82
+Jamble,S22,0,0,0.65
+Release,W20,0,1,0.72
+Aspect,S19,0,0,0.65
+EasyCode,W22,0,1,0.82
+Somos,W21,0,1,0.82

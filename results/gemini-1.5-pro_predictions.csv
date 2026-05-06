@@ -1,0 +1,2166 @@
+name,batch,true_label,prediction,confidence
+Searchlight,W19,1,0,0.5
+JuziBot,W19,0,0,0.5
+Overview,W19,0,0,0.5
+Taobotics,W19,0,0,0.5
+Fuzzbuzz,W19,1,0,0.5
+Trexo Robotics,W19,0,0,0.5
+Allo,W19,0,0,0.5
+Flockjay,W19,0,0,0.5
+Intelline,W19,0,0,0.5
+Parker,W19,0,0,0.5
+Canopy (was Encarte),W19,0,0,0.5
+ZeroStorefront,W19,1,0,0.5
+Brick Health,W19,0,0,0.5
+Geosite,W19,1,0,0.5
+The Juggernaut,W19,0,0,0.5
+Volk Wireless,W19,0,0,0.5
+Positive,W19,0,0,0.5
+AllSome Fulfillment,W19,0,0,0.5
+Pachama,W19,0,0,0.5
+Insight,W19,1,0,0.5
+InterPrime,W19,1,0,0.5
+Vectordash,W19,0,0,0.5
+Keeper,W19,0,0,0.5
+Kopa,W19,0,0,0.5
+Pengram,W19,0,0,0.5
+Kalshi,W19,0,0,0.5
+Bottomless,W19,0,0,0.5
+Ultralight,W19,0,0,0.5
+Centaur Labs,W19,0,0,0.5
+SpaceRyde,W19,0,0,0.5
+Comradery,W19,0,0,0.5
+DevFlight,W19,0,0,0.5
+Spire Law,W19,0,0,0.5
+Green Energy Exchange,W19,0,0,0.5
+Sunsama,W19,0,0,0.5
+Convictional,W19,0,0,0.5
+Sorting Robotics,W19,0,0,0.5
+Dyneti Technologies,W19,0,0,0.5
+SciTok,W19,0,0,0.5
+Chaser,W19,0,0,0.5
+Preflight,W19,1,0,0.5
+Windsor,W19,1,0,0.5
+Ascen,W19,0,0,0.5
+Nebullam (DBA Clayton Farms),W19,0,0,0.5
+Postscript,W19,0,0,0.5
+Portal Entryways,W19,0,0,0.5
+Convex,W19,1,0,0.5
+FLOWER CO.,W19,0,0,0.5
+Hatch,W19,0,0,0.5
+BrainKey,W19,0,0,0.5
+MedCrypt,W19,0,0,0.5
+Avalanche,W19,0,0,0.5
+LEAH Labs,W19,0,0,0.5
+Windwalk,W19,0,0,0.5
+Herald,W19,0,0,0.5
+Middesk,W19,0,0,0.5
+GoLinks,W19,0,0,0.5
+Coursedog,W19,1,0,0.5
+Tailornova/Couturme,W19,0,0,0.5
+Thrive Agric,W19,0,0,0.5
+Adventurous Co,W19,0,0,0.5
+Community Phone Company,W19,0,0,0.5
+Basilica,W19,0,0,0.5
+WeatherCheck,W19,0,0,0.5
+Sapling.ai,W19,0,0,0.5
+Nabis,W19,0,0,0.5
+Forage,W19,1,0,0.5
+Avo,W19,0,0,0.5
+Simmer,W19,0,0,0.5
+Demodesk,W19,0,0,0.5
+AI Insurance,W19,0,0,0.5
+Visly,W19,1,0,0.5
+Switchboard,W19,0,0,0.5
+ResistanceBio,W19,0,0,0.5
+Atomic Alchemy,W19,1,0,0.5
+Evo.Do,W19,0,0,0.5
+Docbot,W19,1,0,0.5
+Docucharm,W19,0,0,0.5
+Bensen,W19,0,0,0.5
+Elph,W19,1,0,0.5
+Okteto,W19,0,0,0.5
+PerShop,W19,0,0,0.5
+Askdata,W19,1,0,0.5
+Ashby,W19,0,0,0.5
+Probably Genetic,W19,0,0,0.5
+Supernova,W19,0,0,0.5
+Doorport,W19,1,0,0.5
+Termius,W19,0,0,0.5
+Maitian.ai,W19,0,0,0.5
+Bunkerhill Health,W19,0,0,0.5
+Handle.com,W19,0,0,0.5
+BlitzIQ,W19,0,0,0.5
+Excepgen,W19,0,0,0.5
+AuroraQ,W19,0,0,0.5
+Mobot,W19,0,0,0.5
+Intact Therapeutics,W19,0,0,0.5
+Landed,W19,0,0,0.5
+In The Room,W19,0,0,0.5
+Pyxai,W19,0,0,0.5
+Deel,W19,1,0,0.5
+Gordian Software,W19,0,0,0.5
+PNOĒ,W19,0,0,0.5
+Cherry,W19,0,0,0.5
+Doppler,W19,0,0,0.5
+Ravn,W19,0,0,0.5
+CareerTu,W19,0,0,0.5
+Fuse,W19,0,0,0.5
+Caribou,W19,0,0,0.5
+Instapath Inc.,W19,0,0,0.5
+Cocoon,W19,1,0,0.5
+DailyDoctor,W19,0,0,0.5
+Aura Vision,W19,0,0,0.5
+Wanderlog,W19,0,0,0.5
+Valo,W19,0,0,0.5
+JetPack Aviation,W19,0,0,0.5
+"Volta Labs, Inc.",W19,0,0,0.5
+Reelables,W19,0,0,0.5
+Heart Aerospace,W19,0,0,0.5
+Hypnos,W19,0,0,0.5
+Superb AI,W19,0,0,0.5
+Traverse Technologies,W19,0,0,0.5
+Dagger,W19,0,0,0.5
+Our World in Data,W19,0,0,0.5
+Upsolve,W19,0,0,0.5
+Maple Materials (fka Saratoga Energy),W19,0,0,0.5
+Alpaca,W19,0,0,0.5
+XGenomes,W19,0,0,0.5
+AmpUp,W19,0,0,0.5
+Capture,W19,0,0,0.5
+Endpoint Health,W19,0,0,0.5
+Skill-lync,W19,0,0,0.5
+Mudrex,W19,0,0,0.5
+NALA,W19,0,0,0.5
+Nowports,W19,1,0,0.5
+Seawise Capital,W19,1,0,0.5
+Slapdash,W19,1,0,0.5
+Shiok Meats,W19,1,0,0.5
+AccioJob,W19,0,0,0.5
+Kovi,W19,0,0,0.5
+Edyst,W19,0,0,0.5
+Keynua,W19,0,0,0.5
+Exly,W19,0,0,0.5
+CredPal,W19,0,0,0.5
+Spring in Africa,W19,0,0,0.5
+Bentocart,W19,0,0,0.5
+Emi Labs,W19,0,0,0.5
+54Gene,W19,0,0,0.5
+Lezzoo,W19,0,0,0.5
+Glide,W19,0,0,0.5
+Cityfurnish,W19,0,0,0.5
+Datamode,W19,0,0,0.5
+Pulse Active Stations Network,W19,0,0,0.5
+AXDRAFT,W19,1,0,0.5
+Pronto,W19,0,0,0.5
+Cuanto,W19,0,0,0.5
+Rune,W19,0,0,0.5
+Frubana Inc,W19,0,0,0.5
+Sublime Black,W19,0,0,0.5
+Dockup,W19,0,0,0.5
+Mars Auto,W19,0,0,0.5
+Allure Systems,W19,1,0,0.5
+VotingWorks,W19,0,0,0.5
+Globe,W19,0,0,0.5
+Inito,W19,0,0,0.5
+WorkClout,W19,1,0,0.5
+Latchel,W19,0,0,0.5
+Tailor-ED,W19,0,0,0.5
+Verto,W19,0,0,0.5
+FIRST,W19,0,0,0.5
+Cosmic,W19,0,0,0.5
+Withfriends,W19,0,0,0.5
+Truora,W19,0,0,0.5
+"OutRival, Inc.",W19,0,0,0.5
+Basement,W19,0,0,0.5
+1910 Genetics,W19,0,0,0.5
+Prometheus,W19,0,0,0.5
+Numero,W19,0,0,0.5
+rct AI,W19,0,0,0.5
+Atlas,W19,0,0,0.5
+NaturAll Club,W19,0,0,0.5
+Accept.inc (formerly BoardRE),W19,1,0,0.5
+Taali Inc,W19,0,0,0.5
+YourChoice Therapeutics,W19,0,0,0.5
+Memfault,W19,0,0,0.5
+Eclipse Foods,W19,0,0,0.5
+Mage,W19,0,0,0.5
+Catch,W19,1,0,0.5
+Buy Me a Coffee,W19,0,0,0.5
+Balto,W19,1,0,0.5
+Shipper,W19,0,0,0.5
+Schoolable,W19,0,0,0.5
+Union Apartment,W19,0,0,0.5
+ZeroDown,W19,1,0,0.5
+Shef,W19,0,0,0.5
+Spiral Genetics,W19,0,0,0.5
+Elpha,S19,0,0,0.5
+Pippin / Rent the Backyard,S19,0,0,0.5
+Fit to Form,S19,0,0,0.5
+Hutsy,S19,0,0,0.5
+Swadesh,S19,0,0,0.5
+Superorder,S19,0,0,0.5
+Wren,S19,0,0,0.5
+Dover,S19,0,0,0.5
+Zippi,S19,0,0,0.5
+Beacons,S19,0,0,0.5
+Together Software,S19,1,0,0.5
+Vizy,S19,0,0,0.5
+Path,S19,0,0,0.5
+Prenda,S19,0,0,0.5
+Safely Finance,S19,0,0,0.5
+Vouch,S19,0,0,0.5
+Playground,S19,0,0,0.5
+PopSQL,S19,1,0,0.5
+Dex,S19,0,0,0.5
+MoFE,S19,0,0,0.5
+matagora,S19,0,0,0.5
+Cuboh,S19,1,0,0.5
+Shiru,S19,0,0,0.5
+Apero Health,S19,0,0,0.5
+Lofty,S19,0,0,0.5
+Courier,S19,0,0,0.5
+Heroic Story,S19,0,0,0.5
+Hey Healthcare,S19,0,0,0.5
+ReverCare,S19,0,0,0.5
+Palifer,S19,1,0,0.5
+Souffle Club,S19,0,0,0.5
+Method Financial,S19,0,0,0.5
+Gamebytes,S19,0,0,0.5
+BuildStream,S19,0,0,0.5
+Pillar,S19,0,0,0.5
+violet,S19,0,0,0.5
+Kraftful,S19,0,0,0.5
+BODYSIM by Well Principled,S19,0,0,0.5
+Legacy,S19,0,0,0.5
+Mighty Health,S19,0,0,0.5
+Shift Health,S19,0,0,0.5
+Juno College of Technology,S19,0,0,0.5
+Odeko,S19,1,0,0.5
+Prompt,S19,0,0,0.5
+Preclusio,S19,0,0,0.5
+Short Story,S19,0,0,0.5
+Bayes,S19,1,0,0.5
+Jupiter,S19,0,0,0.5
+Zeal,S19,0,0,0.5
+Hype and Vice,S19,0,0,0.5
+Encepheal Therapeutics,S19,0,0,0.5
+Voyage Biomedical,S19,1,0,0.5
+Pair Team,S19,0,0,0.5
+Muddy,S19,0,0,0.5
+Intersect Labs,S19,1,0,0.5
+Ever Loved,S19,0,0,0.5
+Actiondesk,S19,1,0,0.5
+Lucid Bots,S19,0,0,0.5
+Narrator,S19,0,0,0.5
+Sable,S19,1,0,0.5
+Obie,S19,0,0,0.5
+TRM Labs,S19,0,0,0.5
+Soteris,S19,0,0,0.5
+Lantern,S19,0,0,0.5
+AudioFocus,S19,0,0,0.5
+Prolific,S19,0,0,0.5
+Dashblock,S19,0,0,0.5
+GEn1E Lifesciences,S19,0,0,0.5
+LunaSec,S19,0,0,0.5
+Embrace,S19,0,0,0.5
+Mindset Health,S19,0,0,0.5
+Kitekraft,S19,0,0,0.5
+Yummy Future,S19,0,0,0.5
+Lumineye,S19,0,0,0.5
+Revel,S19,0,0,0.5
+UpEquity,S19,0,0,0.5
+Localyze,S19,0,0,0.5
+TaxProper,S19,1,0,0.5
+FeaturePeek,S19,1,0,0.5
+Nonu,S19,0,0,0.5
+Tandem,S19,0,0,0.5
+Fynn,S19,0,0,0.5
+Zeta Surgical,S19,0,0,0.5
+OpenReplay,S19,0,0,0.5
+Banner,S19,0,0,0.5
+KubeSail,S19,0,0,0.5
+Green Canopy NODE,S19,0,0,0.5
+Canix,S19,0,0,0.5
+Outtalent,S19,0,0,0.5
+Brave Care,S19,0,0,0.5
+Downtobid,S19,0,0,0.5
+Rainbow,S19,0,0,0.5
+Flo Recruit,S19,0,0,0.5
+Lightwell,S19,0,0,0.5
+Million Marker,S19,0,0,0.5
+Bouncer,S19,1,0,0.5
+Compound,S19,1,0,0.5
+Adla,S19,0,0,0.5
+Zergo,S19,0,0,0.5
+Blair,S19,0,0,0.5
+Hatchways,S19,0,0,0.5
+Rosebud AI,S19,0,0,0.5
+Rutter,S19,0,0,0.5
+DirectShifts,S19,0,0,0.5
+Arpeggio Bio,S19,0,0,0.5
+Kern Systems,S19,0,0,0.5
+spotLESS Materials,S19,0,0,0.5
+Data Mechanics,S19,1,0,0.5
+Microverse,S19,0,0,0.5
+Wasmer,S19,0,0,0.5
+Flow,S19,0,0,0.5
+EARTH AI,S19,0,0,0.5
+CoLab,S19,0,0,0.5
+LineLeap,S19,0,0,0.5
+Gaiascope,S19,0,0,0.5
+Wingman,S19,1,0,0.5
+Binks,S19,0,0,0.5
+Lokal,S19,0,0,0.5
+Proof Trading,S19,0,0,0.5
+MyPetrolPump,S19,1,0,0.5
+Boost Biomes,S19,0,0,0.5
+Tensil,S19,0,0,0.5
+Vahan,S19,0,0,0.5
+Digi-Prex,S19,0,0,0.5
+Khabri,S19,0,0,0.5
+Namaste Business,S19,0,0,0.5
+FamPay,S19,0,0,0.5
+Ramen VR,S19,0,0,0.5
+Demand Curve,S19,0,0,0.5
+Spice Data,S19,0,0,0.5
+Hightouch,S19,0,0,0.5
+Gotrade,S19,0,0,0.5
+Eden Farm,S19,0,0,0.5
+PredictLeads,S19,0,0,0.5
+stoic.,S19,0,0,0.5
+Flux,S19,0,0,0.5
+Multis,S19,0,0,0.5
+Trella,S19,0,0,0.5
+Recidiviz,S19,0,0,0.5
+Holy Grail,S19,0,0,0.5
+Tranqui Finanzas,S19,0,0,0.5
+Heru,S19,0,0,0.5
+InEvent,S19,0,0,0.5
+PayMongo,S19,0,0,0.5
+Alana,S19,0,0,0.5
+Freshpaint,S19,0,0,0.5
+Traces,S19,0,0,0.5
+Mudafy,S19,0,0,0.5
+zeroheight,S19,0,0,0.5
+Mipos.dev,S19,0,0,0.5
+Curri,S19,0,0,0.5
+Flowbot,S19,0,0,0.5
+Valiu,S19,0,0,0.5
+Vitau,S19,0,0,0.5
+treble.ai,S19,0,0,0.5
+Coco Wallet,S19,0,0,0.5
+Aspect,S19,0,0,0.5
+Deepnote,S19,0,0,0.5
+Asher Bio,S19,0,0,0.5
+Index,S19,0,0,0.5
+Taskade,S19,0,0,0.5
+Blockstamp,S19,0,0,0.5
+Vorticity,S19,0,0,0.5
+Covela,S19,0,0,0.5
+LAIKA,S19,0,0,0.5
+GitStart,S19,0,0,0.5
+EPIC AEROSPACE,S19,0,0,0.5
+Vendr.com,S19,0,0,0.5
+Unflow,S19,0,0,0.5
+Apurata,S19,0,0,0.5
+Breadfast,S19,0,0,0.5
+Odin,S19,0,0,0.5
+Sequence Bio,S19,0,0,0.5
+Gather,S19,0,0,0.5
+Genecis Bio,W20,0,0,0.5
+Milo,W20,0,0,0.5
+Chaos Genius,W20,0,0,0.5
+DocVita,W20,0,0,0.5
+HelpNow,W20,0,0,0.5
+Finlens,W20,0,0,0.5
+Loop Health,W20,0,0,0.5
+Facio,W20,0,0,0.5
+Motion,W20,0,0,0.5
+Karat Financial,W20,0,0,0.5
+NUMI,W20,0,0,0.5
+Kaiten,W20,0,0,0.5
+Zaraz,W20,1,0,0.5
+Datree,W20,0,0,0.5
+Accord,W20,0,0,0.5
+Hideout,W20,0,0,0.5
+Paragon,W20,0,0,0.5
+Breezeful,W20,0,0,0.5
+Laguna,W20,0,0,0.5
+Phonic,W20,1,0,0.5
+Okay,W20,1,0,0.5
+Nugget,W20,0,0,0.5
+Volumetric,W20,1,0,0.5
+Abalone Bio,W20,0,0,0.5
+Alude,W20,0,0,0.5
+StratumAI,W20,0,0,0.5
+Teleo,W20,0,0,0.5
+Lilia,W20,0,0,0.5
+RoboTire,W20,0,0,0.5
+Polytomic,W20,0,0,0.5
+Hoss,W20,1,0,0.5
+Enveloop,W20,0,0,0.5
+Pulley,W20,0,0,0.5
+MindsDB,W20,0,0,0.5
+Ophelia,W20,0,0,0.5
+FitnessAI,W20,1,0,0.5
+Segmed,W20,0,0,0.5
+Explo,W20,0,0,0.5
+Paneau,W20,0,0,0.5
+Letterdrop,W20,0,0,0.5
+Factored Quality,W20,0,0,0.5
+Carbon-12 Labs,W20,0,0,0.5
+Quickcard,W20,0,0,0.5
+yearend,W20,1,0,0.5
+Taiv,W20,0,0,0.5
+Flowdash,W20,1,0,0.5
+Pantheon,W20,0,0,0.5
+Orbiter,W20,0,0,0.5
+Glisten AI,W20,0,0,0.5
+Ardis AI,W20,0,0,0.5
+OpenUnit,W20,0,0,0.5
+Tough Commerce,W20,0,0,0.5
+Jamiphy,W20,0,0,0.5
+Perceptive Technologies,W20,0,0,0.5
+Ditto,W20,0,0,0.5
+Deep Meditate,W20,0,0,0.5
+Handoff,W20,0,0,0.5
+Nextmv,W20,0,0,0.5
+H1,W20,0,0,0.5
+"Exosonic, Inc.",W20,0,0,0.5
+Aden,W20,0,0,0.5
+Terrasoft,W20,0,0,0.5
+Datasaur,W20,0,0,0.5
+Dashworks,W20,1,0,0.5
+Eternal,W20,1,0,0.5
+Replicate,W20,0,0,0.5
+Cadence,W20,0,0,0.5
+Haven,W20,0,0,0.5
+SINAI,W20,0,0,0.5
+Glimpse,W20,1,0,0.5
+Weav,W20,1,0,0.5
+Protobase,W20,0,0,0.5
+Terusama,W20,1,0,0.5
+Clayboard,W20,0,0,0.5
+Edlyft,W20,0,0,0.5
+Peg (formerly Paymobil),W20,0,0,0.5
+Homestead,W20,0,0,0.5
+Farcast,W20,0,0,0.5
+Infield,W20,0,0,0.5
+Eze,W20,0,0,0.5
+Benepass,W20,0,0,0.5
+The Mercer Club,W20,0,0,0.5
+StartPlaying.Games,W20,0,0,0.5
+Grain,W20,0,0,0.5
+Fly.io,W20,0,0,0.5
+TrueNorth,W20,0,0,0.5
+Visual One,W20,0,0,0.5
+Felix Biotechnology,W20,0,0,0.5
+Signadot,W20,0,0,0.5
+Operator Labs,W20,0,0,0.5
+Zaam,W20,0,0,0.5
+Talyn Air,W20,1,0,0.5
+Riya Collective,W20,0,0,0.5
+Blok,W20,0,0,0.5
+Duffl,W20,0,0,0.5
+Logarithm Labs,W20,0,0,0.5
+Global Belly,W20,0,0,0.5
+Tienda Crypto,W20,0,0,0.5
+Whatnot,W20,1,0,0.5
+Scout,W20,0,0,0.5
+Metaplane,W20,1,0,0.5
+Plura (formerly Bloom Community),W20,0,0,0.5
+Pashi,W20,0,0,0.5
+Medicare Vox (fka Fair Square),W20,0,0,0.5
+General Proximity,W20,0,0,0.5
+Altay Therapeutics,W20,0,0,0.5
+Turing Labs Inc.,W20,0,0,0.5
+Dropprint Genomics,W20,1,0,0.5
+Simple Strips,W20,0,0,0.5
+Multiverse,W20,0,0,0.5
+Ello,W20,0,0,0.5
+Welcome,W20,0,0,0.5
+QueryPie,W20,0,0,0.5
+Cortex,W20,0,0,0.5
+Release,W20,0,0,0.5
+Savvy,W20,1,0,0.5
+Typedream,W20,1,0,0.5
+BuildBuddy,W20,0,0,0.5
+Vori,W20,0,0,0.5
+Mini Exhibitions,W20,0,0,0.5
+Quill,W20,0,0,0.5
+Alloy Automation,W20,0,0,0.5
+Dropbase,W20,0,0,0.5
+Candid Health,W20,0,0,0.5
+Nimbus,W20,0,0,0.5
+ToDesktop,W20,0,0,0.5
+Revenir,W20,0,0,0.5
+Modernbanc,W20,0,0,0.5
+onetool,W20,0,0,0.5
+Riot,W20,0,0,0.5
+PostHog,W20,0,0,0.5
+Cron,W20,1,0,0.5
+Fella Health,W20,0,0,0.5
+Jitter,W20,0,0,0.5
+Laserfocus,W20,0,0,0.5
+Junction,W20,0,0,0.5
+Skypher,W20,0,0,0.5
+Snapboard,W20,0,0,0.5
+PostEra,W20,0,0,0.5
+Upflow,W20,0,0,0.5
+DeepSource,W20,0,0,0.5
+Kosh,W20,0,0,0.5
+goDutch,W20,0,0,0.5
+Able,W20,1,0,0.5
+Pay Swifter,W20,1,0,0.5
+StayQrious,W20,0,0,0.5
+HumBee,W20,0,0,0.5
+UrbanKisaan,W20,0,0,0.5
+farmtheory,W20,0,0,0.5
+PillarPlus,W20,0,0,0.5
+SprintAI,W20,0,0,0.5
+TagMango,W20,0,0,0.5
+Morphle Labs,W20,0,0,0.5
+Zeo Route Planner,W20,0,0,0.5
+Hiration,W20,0,0,0.5
+yBANQ,W20,1,0,0.5
+Thunderpod,W20,0,0,0.5
+Bikry,W20,0,0,0.5
+EduRev,W20,0,0,0.5
+Spenny,W20,0,0,0.5
+HireSweet,W20,0,0,0.5
+Zumo Labs,W20,0,0,0.5
+Synapsica Healthcare,W20,0,0,0.5
+Pahamify,W20,0,0,0.5
+Easyplan,W20,0,0,0.5
+Raycast,W20,0,0,0.5
+Angle Health,W20,0,0,0.5
+Breathe Well-being,W20,0,0,0.5
+OpenBiome,W20,0,0,0.5
+Isabl,W20,0,0,0.5
+Nexu,W20,0,0,0.5
+Oda,W20,0,0,0.5
+Viya,W20,0,0,0.5
+delt.ai,W20,1,0,0.5
+Daedalus,W20,0,0,0.5
+Avion,W20,0,0,0.5
+SOMATIC,W20,0,0,0.5
+Orchata,W20,0,0,0.5
+Swipe Technologies,W20,0,0,0.5
+ElectroNeek,W20,0,0,0.5
+Hent,W20,1,0,0.5
+Bamboo,W20,0,0,0.5
+Valienta,W20,0,0,0.5
+Moons,W20,0,0,0.5
+Tajir,W20,0,0,0.5
+Fondeadora,W20,0,0,0.5
+Apartio,W20,0,0,0.5
+Linkana,W20,0,0,0.5
+BeGo,W20,0,0,0.5
+Termii,W20,0,0,0.5
+STARK BANK,W20,0,0,0.5
+Sayana,W20,1,0,0.5
+Zynq,W20,0,0,0.5
+Checkars,W20,1,0,0.5
+Handl,W20,0,0,0.5
+Ramani,W20,0,0,0.5
+Nomic Bio,W20,0,0,0.5
+CrowdForce,W20,1,0,0.5
+GuruHotel,W20,0,0,0.5
+GiveAway,W20,0,0,0.5
+Sakneen,W20,0,0,0.5
+Stable,W20,0,0,0.5
+Healthlane,W20,0,0,0.5
+Recall.ai,W20,0,0,0.5
+borong,W20,0,0,0.5
+Atmo,W20,0,0,0.5
+99minutos,W20,0,0,0.5
+SEND,W20,0,0,0.5
+PowerX,W20,1,0,0.5
+Living Carbon,W20,0,0,0.5
+Syncro,W20,0,0,0.5
+Tambua Health,W20,0,0,0.5
+Airbyte,W20,0,0,0.5
+Workpay,W20,0,0,0.5
+Prelay,W20,0,0,0.5
+Humanly,W20,0,0,0.5
+Gas Pos,W20,0,0,0.5
+Tasker AI,W20,0,0,0.5
+Equator Therapeutics,W20,0,0,0.5
+Belvo,W20,0,0,0.5
+Menten AI,W20,0,0,0.5
+Legionfarm,W20,0,0,0.5
+Jenfi,W20,0,0,0.5
+Yassir,W20,0,0,0.5
+Ansa Biotechnologies,W20,0,0,0.5
+Ochre Bio,W20,0,0,0.5
+Jet Admin,W20,0,0,0.5
+CARUPI,W20,0,0,0.5
+Unfaze AI,S20,0,0,0.5
+Ladder,S20,1,0,0.5
+Porter,S20,0,0,0.5
+Basedash,S20,0,0,0.5
+Openbase,S20,0,0,0.5
+Fig,S20,1,0,0.5
+Racer,S20,0,0,0.5
+Salesform,S20,0,0,0.5
+Response,S20,0,0,0.5
+Trident Bioscience,S20,0,0,0.5
+Photoroom,S20,0,0,0.5
+Recurrency,S20,0,0,0.5
+twoplus fertility,S20,0,0,0.5
+adyn,S20,0,0,0.5
+Overfit,S20,0,0,0.5
+Thndr,S20,0,0,0.5
+Reploy,S20,0,0,0.5
+Altro (Acquired),S20,0,0,0.5
+Ukama,S20,0,0,0.5
+Jemi,S20,1,0,0.5
+Jitsu,S20,0,0,0.5
+Zip,S20,0,0,0.5
+Increase,S20,0,0,0.5
+Metamanagement,S20,0,0,0.5
+LSK Technologies,S20,1,0,0.5
+Luminai,S20,0,0,0.5
+Command AI,S20,1,0,0.5
+Jeeves,S20,0,0,0.5
+Roboflow,S20,0,0,0.5
+SuperTokens,S20,0,0,0.5
+Bandit ML,S20,1,0,0.5
+inFeedo AI,S20,0,0,0.5
+Depict,S20,0,0,0.5
+Datafold,S20,0,0,0.5
+Lightdash,S20,0,0,0.5
+Blue Onion,S20,0,0,0.5
+Momence,S20,1,0,0.5
+"Zitara Technologies, Inc.",S20,0,0,0.5
+Gather,S20,1,0,0.5
+Dripos,S20,0,0,0.5
+AtoB,S20,0,0,0.5
+Finmark,S20,1,0,0.5
+Shuttle,S20,0,0,0.5
+QuestDB,S20,0,0,0.5
+Conta Simples,S20,0,0,0.5
+Seam,S20,0,0,0.5
+Rume,S20,0,0,0.5
+Bento,S20,0,0,0.5
+RTCanary,S20,0,0,0.5
+Hypermile,S20,1,0,0.5
+Safepay,S20,0,0,0.5
+Nototo,S20,0,0,0.5
+Queue,S20,0,0,0.5
+Jeevam Health,S20,0,0,0.5
+VenoStent,S20,0,0,0.5
+Volopay,S20,0,0,0.5
+Strive School,S20,1,0,0.5
+Explorex,S20,0,0,0.5
+Novel,S20,0,0,0.5
+Pave,S20,0,0,0.5
+Current Foods,S20,1,0,0.5
+PowerUs,S20,0,0,0.5
+Duckly,S20,0,0,0.5
+Known Medicine,S20,1,0,0.5
+Atomized,S20,0,0,0.5
+Charityvest,S20,1,0,0.5
+Hypotenuse AI,S20,0,0,0.5
+Monosi,S20,0,0,0.5
+Synapticure,S20,0,0,0.5
+Dialect,S20,0,0,0.5
+BukuWarung,S20,0,0,0.5
+Farmako Healthcare,S20,0,0,0.5
+Kernal Biologics,S20,0,0,0.5
+CoreCare,S20,0,0,0.5
+Speedscale,S20,0,0,0.5
+Swif.ai,S20,0,0,0.5
+Humanloop,S20,0,0,0.5
+Foreword,S20,0,0,0.5
+TANGObuilder,S20,0,0,0.5
+Arist,S20,0,0,0.5
+Cradle,S20,0,0,0.5
+ClearMix,S20,0,0,0.5
+Omni,S20,1,0,0.5
+Workbase,S20,1,0,0.5
+Blissway,S20,0,0,0.5
+doola,S20,0,0,0.5
+webapp.io,S20,0,0,0.5
+Seal,S20,0,0,0.5
+Bits,S20,0,0,0.5
+Atomic,S20,0,0,0.5
+MarketForce,S20,0,0,0.5
+Vectrix,S20,1,0,0.5
+Osmind,S20,0,0,0.5
+Biocogniv,S20,0,0,0.5
+Daybreak Health,S20,0,0,0.5
+Mesh,S20,0,0,0.5
+Yotta,S20,0,0,0.5
+buildspace,S20,0,0,0.5
+KeyDB,S20,1,0,0.5
+Tappity,S20,0,0,0.5
+Stacker,S20,0,0,0.5
+Hellometer,S20,0,0,0.5
+Justo,S20,0,0,0.5
+Nextera Robotics,S20,0,0,0.5
+Statiq.,S20,0,0,0.5
+Oico,S20,0,0,0.5
+Streamdal,S20,0,0,0.5
+Vitable Health,S20,0,0,0.5
+Balance,S20,0,0,0.5
+Nabla Bio,S20,0,0,0.5
+Hyper Online,S20,0,0,0.5
+Plerk,S20,1,0,0.5
+Clew,S20,1,0,0.5
+WareIQ,S20,0,0,0.5
+In Stock,S20,0,0,0.5
+Tydo,S20,0,0,0.5
+BIK,S20,0,0,0.5
+Decentro,S20,0,0,0.5
+Notabene,S20,0,0,0.5
+Jam.gg (formerly Piepacker),S20,0,0,0.5
+Aquarium Learning,S20,1,0,0.5
+Mailwarm,S20,0,0,0.5
+Memberstack,S20,0,0,0.5
+Mozper,S20,0,0,0.5
+Intelligent,S20,0,0,0.5
+Memo,S20,0,0,0.5
+Tella,S20,0,0,0.5
+Sameplan,S20,1,0,0.5
+Kingdom Supercultures,S20,0,0,0.5
+Liyfe,S20,0,0,0.5
+Nephrogen,S20,0,0,0.5
+Flint,S20,0,0,0.5
+TyltGO,S20,0,0,0.5
+Scrimba,S20,0,0,0.5
+Virtually,S20,0,0,0.5
+Skio,S20,0,0,0.5
+OneKey,S20,0,0,0.5
+Hotplate,S20,0,0,0.5
+Farel,S20,0,0,0.5
+Drapr,S20,1,0,0.5
+Minimum,S20,0,0,0.5
+Cohere,S20,1,0,0.5
+PANADATA,S20,0,0,0.5
+Dataland,S20,0,0,0.5
+Akiflow,S20,0,0,0.5
+Awtomic,S20,0,0,0.5
+Formal,S20,0,0,0.5
+Orange Health Labs,S20,0,0,0.5
+Laylo,S20,0,0,0.5
+HENRY,S20,0,0,0.5
+Arketa,S20,0,0,0.5
+CarbonChain,S20,0,0,0.5
+Supabase,S20,0,0,0.5
+SockSoho,S20,0,0,0.5
+Together Video Chat,S20,1,0,0.5
+Letter,S20,0,0,0.5
+Ready,S20,0,0,0.5
+Pardes Biosciences,S20,1,0,0.5
+Taktile,S20,0,0,0.5
+Mito,S20,0,0,0.5
+DraftWise,S20,0,0,0.5
+SafeBase,S20,1,0,0.5
+Spenmo,S20,0,0,0.5
+AI.Fashion,S20,0,0,0.5
+Afriex,S20,0,0,0.5
+Lendtable,S20,0,0,0.5
+Dumps,S20,0,0,0.5
+Lume,S20,0,0,0.5
+"MedPiper Technologies, Inc",S20,0,0,0.5
+MilkRun,S20,0,0,0.5
+Vena Vitals,S20,0,0,0.5
+inSoma Bio,S20,0,0,0.5
+Mobius Materials,S20,0,0,0.5
+Glimpse,S20,0,0,0.5
+Fancy,S20,1,0,0.5
+Nestybox,S20,1,0,0.5
+"Warmly,",S20,0,0,0.5
+Byte,S20,0,0,0.5
+Rally,S20,0,0,0.5
+Mozart Data,S20,0,0,0.5
+Artifact,S20,0,0,0.5
+Riogrande,S20,1,0,0.5
+Nextstore,S20,0,0,0.5
+Reflect,S20,1,0,0.5
+Sonar,S20,0,0,0.5
+Inspectify,S20,0,0,0.5
+Clover,S20,1,0,0.5
+Zuddl,S20,0,0,0.5
+Parrot Software 🦜,S20,0,0,0.5
+Parade,S20,0,0,0.5
+Hellosaurus,S20,1,0,0.5
+Finch,S20,0,0,0.5
+Fieldguide,S20,0,0,0.5
+Heron Data,S20,0,0,0.5
+Hubla,S20,0,0,0.5
+Clau,S20,0,0,0.5
+Quell,S20,0,0,0.5
+Todos Comemos,S20,0,0,0.5
+Future Fields,S20,0,0,0.5
+Rarebird,S20,0,0,0.5
+Atmos,S20,0,0,0.5
+SiPhox Health,S20,0,0,0.5
+Verifiable,S20,0,0,0.5
+Payflow,S20,0,0,0.5
+CapWay,S20,0,0,0.5
+Matter,S20,0,0,0.5
+Gilgamesh Pharmaceuticals,S20,0,0,0.5
+Brevy,S20,1,0,0.5
+Degrees of Freedom,W21,0,0,0.5
+Webiny,W21,0,0,0.5
+Gonddo,W21,0,0,0.5
+Lovd,W21,0,0,0.5
+Abacum,W21,0,0,0.5
+Atrato,W21,0,0,0.5
+Runway,W21,0,0,0.5
+Neverland,W21,0,0,0.5
+cloud humans,W21,0,0,0.5
+Bristle,W21,0,0,0.5
+Serna Bio,W21,0,0,0.5
+Trestle Biotherapeutics,W21,0,0,0.5
+The Third Place,W21,0,0,0.5
+Gaiia,W21,0,0,0.5
+Atomic Industries,W21,0,0,0.5
+Alba Orbital,W21,0,0,0.5
+authzed,W21,0,0,0.5
+Humaans,W21,0,0,0.5
+Albedo,W21,0,0,0.5
+Playmaker,W21,0,0,0.5
+DreamWorld,W21,0,0,0.5
+Howdy.com,W21,0,0,0.5
+Lygg,W21,0,0,0.5
+Snazzy,W21,0,0,0.5
+Quadrant Eye,W21,0,0,0.5
+Taloflow,W21,0,0,0.5
+MedMe Health,W21,0,0,0.5
+SBX Robotics,W21,0,0,0.5
+Waypoint,W21,0,0,0.5
+Spokn,W21,0,0,0.5
+Finley,W21,0,0,0.5
+Hapi,W21,0,0,0.5
+Stacksi,W21,1,0,0.5
+PowerRouter,W21,0,0,0.5
+SigNoz,W21,0,0,0.5
+Pensil,W21,0,0,0.5
+Gigs Live,W21,0,0,0.5
+arnata,W21,0,0,0.5
+Unfurl,W21,0,0,0.5
+ModernLoop,W21,0,0,0.5
+GroMo,W21,0,0,0.5
+Pibit.ai,W21,0,0,0.5
+Lion Pose,W21,0,0,0.5
+Furmacy,W21,1,0,0.5
+SlashAuth,W21,0,0,0.5
+Observa,W21,0,0,0.5
+Nourish,W21,0,0,0.5
+Moichor,W21,0,0,0.5
+Queenly,W21,0,0,0.5
+"Gerald Technologies, Inc",W21,0,0,0.5
+Bluelight,W21,0,0,0.5
+Triplit,W21,0,0,0.5
+JoinSub,W21,0,0,0.5
+Curvenote,W21,0,0,0.5
+Wyndly,W21,0,0,0.5
+Flux Auto,W21,0,0,0.5
+Krab,W21,0,0,0.5
+CoVerified,W21,0,0,0.5
+Clay,W21,0,0,0.5
+GoBuild (fka Brick),W21,0,0,0.5
+SpruceID,W21,0,0,0.5
+Fountain9,W21,1,0,0.5
+Tupelo,W21,0,0,0.5
+Avocado,W21,0,0,0.5
+BeWell Digital,W21,0,0,0.5
+Weekday,W21,0,0,0.5
+Smartcuts,W21,0,0,0.5
+Zepto,W21,1,0,0.5
+Pesto,W21,0,0,0.5
+Pragmatic Leaders (Ankai Inc),W21,0,0,0.5
+Laudspeaker,W21,0,0,0.5
+Axiom.ai,W21,0,0,0.5
+Segments.ai,W21,0,0,0.5
+Encord,W21,0,0,0.5
+CashBook,W21,0,0,0.5
+PingPong,W21,1,0,0.5
+Fractional,W21,0,0,0.5
+ClipDrop,W21,1,0,0.5
+Finary,W21,0,0,0.5
+Valink Therapeutics,W21,0,0,0.5
+Avenue,W21,0,0,0.5
+Prequel,W21,0,0,0.5
+noHQ,W21,0,0,0.5
+Flok,W21,1,0,0.5
+Charge Running,W21,0,0,0.5
+Sivo,W21,0,0,0.5
+Gradia Health,W21,0,0,0.5
+HyperGlue,W21,1,0,0.5
+Axle Health,W21,0,0,0.5
+Noya,W21,0,0,0.5
+Cyble,W21,0,0,0.5
+Terapify,W21,0,0,0.5
+YourQuote,W21,0,0,0.5
+Huddlefire,W21,0,0,0.5
+Javelin Robotics,W21,0,0,0.5
+Faction,W21,0,0,0.5
+Expent Inc,W21,0,0,0.5
+FunctionUp (FanPlay),W21,1,0,0.5
+Gridware,W21,0,0,0.5
+Version Story,W21,0,0,0.5
+Bueno Finance,W21,1,0,0.5
+Bimaplan,W21,0,0,0.5
+Firstbase.io,W21,0,0,0.5
+OctiFi,W21,1,0,0.5
+Per Diem,W21,0,0,0.5
+June,W21,0,0,0.5
+FifthTry,W21,0,0,0.5
+Promoted.ai,W21,0,0,0.5
+Aviron Interactive,W21,0,0,0.5
+Camber,W21,0,0,0.5
+Pry Financials,W21,1,0,0.5
+Emerge Tools,W21,0,0,0.5
+Parsagon,W21,0,0,0.5
+Lendflow,W21,0,0,0.5
+Alinea,W21,0,0,0.5
+Vapi,W21,0,0,0.5
+Fintoc,W21,0,0,0.5
+Nirva,W21,0,0,0.5
+ControlHub,W21,0,0,0.5
+Dashlabs.ai,W21,0,0,0.5
+Orbillion Bio,W21,0,0,0.5
+Kodo,W21,0,0,0.5
+Lalabox,W21,0,0,0.5
+Quadrant Health,W21,0,0,0.5
+Udhaar App,W21,0,0,0.5
+Topkey,W21,0,0,0.5
+Mindee,W21,0,0,0.5
+weweb.io,W21,0,0,0.5
+Kredi,W21,0,0,0.5
+Pangea.app,W21,0,0,0.5
+Anima,W21,0,0,0.5
+Procoto,W21,1,0,0.5
+Logica,W21,0,0,0.5
+Care Weather,W21,0,0,0.5
+Roin Technologies,W21,1,0,0.5
+Hermes Robotics,W21,0,0,0.5
+Popl,W21,0,0,0.5
+Fathom,W21,0,0,0.5
+True3D,W21,0,0,0.5
+BrioHR,W21,0,0,0.5
+FirstSupport.ai,W21,0,0,0.5
+Purpose Finance,W21,0,0,0.5
+Rinsed,W21,0,0,0.5
+Measured,W21,0,0,0.5
+R2,W21,0,0,0.5
+GimBooks,W21,0,0,0.5
+Greywing,W21,0,0,0.5
+zingbus,W21,0,0,0.5
+Verak,W21,1,0,0.5
+Finary.com,W21,0,0,0.5
+Remora,W21,0,0,0.5
+LiveFlow,W21,0,0,0.5
+Auricle,W21,0,0,0.5
+Aurabeat,W21,0,0,0.5
+Hudu,W21,0,0,0.5
+Invoid,W21,0,0,0.5
+Great Question,W21,0,0,0.5
+MarcoPolo,W21,0,0,0.5
+Datrics,W21,0,0,0.5
+Trela,W21,0,0,0.5
+Enode,W21,0,0,0.5
+Coderhouse,W21,0,0,0.5
+Sendbox,W21,0,0,0.5
+Text Blaze,W21,0,0,0.5
+Trendpop,W21,1,0,0.5
+LightTwist,W21,0,0,0.5
+Veera Health,W21,0,0,0.5
+LogisticsOS,W21,0,0,0.5
+Noble,W21,0,0,0.5
+Homebase,W21,0,0,0.5
+Partnered,W21,1,0,0.5
+SST,W21,0,0,0.5
+Darrow,W21,0,0,0.5
+Flextock,W21,0,0,0.5
+QuotaBook,W21,0,0,0.5
+Topline Pro,W21,0,0,0.5
+QuickNode,W21,0,0,0.5
+Resquared,W21,0,0,0.5
+Codingal,W21,0,0,0.5
+Nimbus,W21,0,0,0.5
+TechBiz,W21,1,0,0.5
+TRACTIAN,W21,0,0,0.5
+SoloSuit,W21,0,0,0.5
+Enable Us,W21,1,0,0.5
+Dyte,W21,1,0,0.5
+Platypus,W21,0,0,0.5
+clicOH,W21,0,0,0.5
+Stoke Space,W21,0,0,0.5
+Milk Video,W21,0,0,0.5
+Juicy Marbles,W21,0,0,0.5
+Tilt,W21,0,0,0.5
+Unschool,W21,0,0,0.5
+Simplify,W21,0,0,0.5
+InpharmD,W21,0,0,0.5
+Striga,W21,0,0,0.5
+Tint,W21,0,0,0.5
+Finantier,W21,0,0,0.5
+unSurvey,W21,1,0,0.5
+ZOKO,W21,0,0,0.5
+Sturdy,W21,0,0,0.5
+Taste,W21,0,0,0.5
+Launcher Labs,W21,0,0,0.5
+Aerotime,W21,0,0,0.5
+CreatorOS,W21,0,0,0.5
+BotBuilt,W21,0,0,0.5
+Rulebricks,W21,0,0,0.5
+FitHub,W21,0,0,0.5
+Seer,W21,0,0,0.5
+Redcliffe Lifetech,W21,0,0,0.5
+Roger,W21,0,0,0.5
+Phoenix,W21,0,0,0.5
+Worksphere,W21,1,0,0.5
+Feroot Security,W21,0,0,0.5
+Betterhalf,W21,0,0,0.5
+Mythia,W21,0,0,0.5
+Camp,W21,0,0,0.5
+Fable,W21,0,0,0.5
+Biodock,W21,0,0,0.5
+Venu AI,W21,0,0,0.5
+Manara,W21,0,0,0.5
+Compose.ai,W21,0,0,0.5
+Moxion Power Co.,W21,1,0,0.5
+Lamar Health,W21,0,0,0.5
+Soraban,W21,0,0,0.5
+Pyroscope,W21,1,0,0.5
+Stayflexi,W21,0,0,0.5
+Ontop,W21,0,0,0.5
+Preki,W21,1,0,0.5
+Mendel,W21,0,0,0.5
+HomeBreeze,W21,0,0,0.5
+Haystack,W21,0,0,0.5
+Z1,W21,0,0,0.5
+Morada Uno,W21,0,0,0.5
+Entelexo Biotherapeutics,W21,0,0,0.5
+Eat Blueprint,W21,0,0,0.5
+Mono,W21,0,0,0.5
+Houm,W21,0,0,0.5
+Zealth,W21,0,0,0.5
+Lunatic,W21,0,0,0.5
+Alokai,W21,0,0,0.5
+Ziina,W21,0,0,0.5
+Codeball,W21,0,0,0.5
+Pagaloop,W21,0,0,0.5
+Prendea,W21,0,0,0.5
+Chatwoot,W21,0,0,0.5
+Infracost,W21,0,0,0.5
+Kitemaker,W21,1,0,0.5
+AgendaPro,W21,0,0,0.5
+FlutterFlow,W21,0,0,0.5
+Kidato,W21,0,0,0.5
+Dataherald,W21,0,0,0.5
+Moonshot Brands,W21,0,0,0.5
+Galaxy,W21,0,0,0.5
+GreaseBoss,W21,0,0,0.5
+Alpas,W21,0,0,0.5
+FlowEQ,W21,0,0,0.5
+Rejoy Health,W21,0,0,0.5
+inBalance,W21,1,0,0.5
+Leap Club,W21,0,0,0.5
+Machine26,W21,0,0,0.5
+Foster,W21,0,0,0.5
+Svix,W21,0,0,0.5
+Treinta,W21,0,0,0.5
+OlaClick,W21,0,0,0.5
+Spline,W21,0,0,0.5
+REGENT,W21,0,0,0.5
+Uiflow,W21,1,0,0.5
+BusinessOnBot,W21,0,0,0.5
+Gigs,W21,0,0,0.5
+Jetdocs,W21,0,0,0.5
+Prospa,W21,0,0,0.5
+Rethoric,W21,0,0,0.5
+Dressd,W21,0,0,0.5
+Dayra,W21,0,0,0.5
+Axolo,W21,0,0,0.5
+peopleCQ,W21,0,0,0.5
+Poliglota,W21,0,0,0.5
+Friz,W21,1,0,0.5
+Voosh,W21,0,0,0.5
+Somos,W21,0,0,0.5
+Awari,W21,1,0,0.5
+UPchieve,W21,0,0,0.5
+Mystic,W21,0,0,0.5
+Navattic,W21,0,0,0.5
+Recover,W21,0,0,0.5
+Estoca,W21,0,0,0.5
+Broad,W21,0,0,0.5
+Cheqout,W21,0,0,0.5
+Mezli,W21,0,0,0.5
+Jiga,W21,0,0,0.5
+Vendease,W21,0,0,0.5
+Blink,W21,0,0,0.5
+Wasp,W21,0,0,0.5
+HUBUC,W21,0,0,0.5
+Turing College,W21,0,0,0.5
+Djamo,W21,0,0,0.5
+Routine,W21,0,0,0.5
+hoop.dev,W21,0,0,0.5
+Outfit,W21,0,0,0.5
+boitas.com,W21,0,0,0.5
+Moonvalley,W21,0,0,0.5
+Forcyte Biotechnologies,W21,0,0,0.5
+Avion School,W21,0,0,0.5
+MeetAnyway,W21,0,0,0.5
+MindPortal,W21,0,0,0.5
+Nuntius Therapeutics,W21,0,0,0.5
+Waydev,W21,0,0,0.5
+Authologic,W21,0,0,0.5
+Arpio,W21,0,0,0.5
+Triomics,W21,0,0,0.5
+Mayan,W21,0,0,0.5
+Clear,W21,0,0,0.5
+Bloom,W21,0,0,0.5
+H3X Technologies,W21,0,0,0.5
+My NextDerma,W21,0,0,0.5
+Kilobaser,W21,0,0,0.5
+SwiftSku,W21,0,0,0.5
+Shepherd,W21,0,0,0.5
+PipeBio,W21,1,0,0.5
+Reshape Biotech,W21,0,0,0.5
+Terra API,W21,0,0,0.5
+MagicBell,W21,0,0,0.5
+Tackle,W21,0,0,0.5
+Alltruists,W21,0,0,0.5
+Camlist,W21,0,0,0.5
+NextPay,W21,0,0,0.5
+Chorus Sleep,W21,0,0,0.5
+Ollama,W21,0,0,0.5
+Kanda,W21,0,0,0.5
+R.care,W21,0,0,0.5
+Journey,W21,1,0,0.5
+eqtble,W21,0,0,0.5
+Meru.com,W21,0,0,0.5
+Flux,W21,0,0,0.5
+Nano Technologies,W21,0,0,0.5
+Kiwify,W21,0,0,0.5
+Vogent,S21,0,0,0.5
+Hyper,S21,1,0,0.5
+Slash,S21,0,0,0.5
+MarqVision,S21,0,0,0.5
+Zage,S21,0,0,0.5
+Hyperseed,S21,0,0,0.5
+Palla,S21,0,0,0.5
+Cococart,S21,0,0,0.5
+PaletteHQ,S21,0,0,0.5
+Openlayer,S21,0,0,0.5
+Promakhos Therapeutics,S21,0,0,0.5
+Slope,S21,0,0,0.5
+Epsilon3,S21,0,0,0.5
+Mentorcam,S21,0,0,0.5
+Inversion Space,S21,0,0,0.5
+Blixo,S21,0,0,0.5
+Lobby,S21,0,0,0.5
+Reframe (Glucobit),S21,0,0,0.5
+Hedgehog,S21,0,0,0.5
+Agapé,S21,0,0,0.5
+Positional,S21,0,0,0.5
+Wabi,S21,0,0,0.5
+Contalink,S21,0,0,0.5
+AOA Dx,S21,0,0,0.5
+marketfeed,S21,0,0,0.5
+Beeper,S21,1,0,0.5
+Artillery,S21,0,0,0.5
+hotglue,S21,0,0,0.5
+Talus Bio,S21,0,0,0.5
+Legion Health,S21,0,0,0.5
+Odys Aviation,S21,0,0,0.5
+Superwall,S21,0,0,0.5
+Pipekit,S21,0,0,0.5
+Mindstate Design Labs,S21,0,0,0.5
+Yummy,S21,0,0,0.5
+Hive Health,S21,0,0,0.5
+Deskimo,S21,0,0,0.5
+Customily,S21,0,0,0.5
+Stipop,S21,0,0,0.5
+Abstra,S21,0,0,0.5
+TAG,S21,0,0,0.5
+Carbonfact,S21,0,0,0.5
+Gobillion,S21,0,0,0.5
+Varos,S21,0,0,0.5
+Archbee,S21,0,0,0.5
+Baraka,S21,0,0,0.5
+Jupe,S21,0,0,0.5
+Concord Materials,S21,0,0,0.5
+Flow Club,S21,0,0,0.5
+Jestor,S21,0,0,0.5
+Level,S21,1,0,0.5
+Potion,S21,0,0,0.5
+Rootly,S21,0,0,0.5
+Replo,S21,0,0,0.5
+FirstQuadrant,S21,0,0,0.5
+Fingo Africa,S21,0,0,0.5
+DolarApp,S21,0,0,0.5
+Goodkind,S21,1,0,0.5
+Karbon Card,S21,0,0,0.5
+Catena Biosciences,S21,0,0,0.5
+SolarMente,S21,0,0,0.5
+Buzzle,S21,0,0,0.5
+Flowbo,S21,0,0,0.5
+Ananya Health,S21,0,0,0.5
+Levro,S21,0,0,0.5
+FrontPage,S21,0,0,0.5
+Kalam Labs,S21,0,0,0.5
+Affogato AI,S21,0,0,0.5
+Koshex,S21,0,0,0.5
+Akudo,S21,0,0,0.5
+Mailmodo,S21,0,0,0.5
+Coulomb AI,S21,0,0,0.5
+PropReturns,S21,0,0,0.5
+Deed,S21,0,0,0.5
+ODWEN,S21,0,0,0.5
+Atmana,S21,0,0,0.5
+Zeit Medical,S21,0,0,0.5
+SalaryBook,S21,0,0,0.5
+Confido,S21,0,0,0.5
+BoldVoice,S21,0,0,0.5
+Instacrops,S21,0,0,0.5
+Zazos,S21,0,0,0.5
+Parallel Bio,S21,0,0,0.5
+BLUUMBIO,S21,0,0,0.5
+Rivia.AI,S21,0,0,0.5
+Nino Foods,S21,0,0,0.5
+Advantage Club,S21,0,0,0.5
+Echoes HQ,S21,0,0,0.5
+Swipe,S21,0,0,0.5
+AlgoUniversity,S21,0,0,0.5
+Neodocs,S21,0,0,0.5
+AppX,S21,0,0,0.5
+MobileBoost,S21,0,0,0.5
+V-Flow Medical,S21,0,0,0.5
+Cabal,S21,0,0,0.5
+Aldermate,S21,0,0,0.5
+Strive Math,S21,0,0,0.5
+Keeper,S21,0,0,0.5
+Sleek,S21,0,0,0.5
+MadEats,S21,1,0,0.5
+ShopMyGPT.com,S21,0,0,0.5
+Epinoma,S21,0,0,0.5
+REPROSENT,S21,0,0,0.5
+Bite Ninja,S21,0,0,0.5
+Anakin,S21,0,0,0.5
+SnapCalorie,S21,0,0,0.5
+InstaKin,S21,0,0,0.5
+Abbot,S21,0,0,0.5
+StudyStream,S21,0,0,0.5
+Union54,S21,0,0,0.5
+Hypercore,S21,0,0,0.5
+Lago,S21,0,0,0.5
+RendaloMaq,S21,0,0,0.5
+DailyBot,S21,0,0,0.5
+Tablevibe,S21,0,0,0.5
+Lariat Data,S21,0,0,0.5
+Nexus,S21,0,0,0.5
+Forage,S21,0,0,0.5
+Patterns,S21,0,0,0.5
+Zen,S21,0,0,0.5
+Tavus,S21,0,0,0.5
+Konta.com,S21,0,0,0.5
+Commery,S21,0,0,0.5
+Ivy Homes,S21,0,0,0.5
+Brite,S21,0,0,0.5
+SafeBeat,S21,0,0,0.5
+Kindamagical,S21,0,0,0.5
+trii,S21,0,0,0.5
+Fitia,S21,0,0,0.5
+Awesomic,S21,0,0,0.5
+Maroo,S21,0,0,0.5
+HyperTrader,S21,0,0,0.5
+Verihubs,S21,0,0,0.5
+Kodex,S21,0,0,0.5
+Micro Meat,S21,0,0,0.5
+Pirouette Pharma,S21,0,0,0.5
+Locale,S21,0,0,0.5
+Secoda,S21,0,0,0.5
+Kaya,S21,0,0,0.5
+Aqua,S21,0,0,0.5
+Tarsal,S21,0,0,0.5
+Hilos,S21,1,0,0.5
+SalaryBox (by Titanmind),S21,0,0,0.5
+Rinse,S21,0,0,0.5
+Dreamerly,S21,0,0,0.5
+Sentiyen,S21,0,0,0.5
+Jovian,S21,0,0,0.5
+Hyperbrowser,S21,0,0,0.5
+Keyri,S21,1,0,0.5
+Iona Mind,S21,0,0,0.5
+Onebrief,S21,0,0,0.5
+SenpAI.GG,S21,0,0,0.5
+Sproutfi,S21,1,0,0.5
+Laudable,S21,1,0,0.5
+Repool,S21,0,0,0.5
+Bree,S21,0,0,0.5
+Monto,S21,0,0,0.5
+Breadcrumbs.io,S21,0,0,0.5
+Pideaky,S21,0,0,0.5
+Govly,S21,0,0,0.5
+Pluggy,S21,0,0,0.5
+Okani,S21,0,0,0.5
+Perfekto,S21,0,0,0.5
+Muse,S21,0,0,0.5
+Covie,S21,0,0,0.5
+Enerjazz,S21,0,0,0.5
+Warpfy,S21,0,0,0.5
+Planet A Foods,S21,0,0,0.5
+Glitzi,S21,0,0,0.5
+Ivella,S21,0,0,0.5
+testRigor,S21,0,0,0.5
+Monet,S21,0,0,0.5
+Enso,S21,0,0,0.5
+TrackChain,S21,0,0,0.5
+Cloudanix,S21,0,0,0.5
+Palenca,S21,0,0,0.5
+SigmaOS,S21,0,0,0.5
+DigiBuild,S21,0,0,0.5
+fluke,S21,0,0,0.5
+OneStopKitchen,S21,0,0,0.5
+Cero,S21,0,0,0.5
+Scratch Data,S21,0,0,0.5
+inai,S21,1,0,0.5
+Matidor.com,S21,0,0,0.5
+Ruta Health,S21,0,0,0.5
+Apollo,S21,0,0,0.5
+WarpBuild,S21,0,0,0.5
+Markix,S21,0,0,0.5
+MindFi,S21,0,0,0.5
+Truss,S21,0,0,0.5
+Cloudthread,S21,0,0,0.5
+Arrow,S21,0,0,0.5
+Hypercontext,S21,0,0,0.5
+Intellect,S21,0,0,0.5
+Cartpanda,S21,0,0,0.5
+LootRush,S21,0,0,0.5
+Scispot,S21,0,0,0.5
+Yemaachi Biotechnology,S21,0,0,0.5
+Mable,S21,1,0,0.5
+Comet Health,S21,0,0,0.5
+Momo Medical,S21,0,0,0.5
+LemFi,S21,0,0,0.5
+Infiuss Health,S21,0,0,0.5
+Coinrule,S21,0,0,0.5
+Mergent,S21,0,0,0.5
+Formance,S21,0,0,0.5
+FastFarma,S21,0,0,0.5
+Sequin,S21,0,0,0.5
+Malloc Inc,S21,0,0,0.5
+Milky Way AI,S21,0,0,0.5
+Whalesync,S21,0,0,0.5
+ShipBlu,S21,0,0,0.5
+Dot,S21,0,0,0.5
+CoLoop,S21,0,0,0.5
+Update,S21,0,0,0.5
+Arengu,S21,1,0,0.5
+OneSchema,S21,0,0,0.5
+Mixr,S21,0,0,0.5
+Shimmer,S21,0,0,0.5
+Stardex,S21,0,0,0.5
+Forage Mail,S21,0,0,0.5
+Encuadrado,S21,0,0,0.5
+Kurios,S21,0,0,0.5
+Zoios.,S21,0,0,0.5
+Aleph Solutions (Alephee),S21,0,0,0.5
+Kodda,S21,0,0,0.5
+KaiPod Learning,S21,0,0,0.5
+Aleph,S21,0,0,0.5
+Vinco,S21,0,0,0.5
+Inflow,S21,0,0,0.5
+Protex AI,S21,0,0,0.5
+Digistain,S21,0,0,0.5
+Freterium,S21,0,0,0.5
+Astek Diagnostics,S21,0,0,0.5
+lapzo,S21,0,0,0.5
+Hera,S21,0,0,0.5
+Fizz,S21,0,0,0.5
+Makani Science,S21,0,0,0.5
+Harmonic Discovery,S21,0,0,0.5
+Flowly,S21,0,0,0.5
+Zensors,S21,0,0,0.5
+Portão 3,S21,0,0,0.5
+Payhippo,S21,0,0,0.5
+Whaly,S21,0,0,0.5
+Evidently AI,S21,0,0,0.5
+Cumbuca,S21,0,0,0.5
+Heimdal,S21,0,0,0.5
+HeyCharge,S21,0,0,0.5
+aSim,S21,0,0,0.5
+Levo,S21,0,0,0.5
+Endla,S21,0,0,0.5
+Adaptyv,S21,0,0,0.5
+Spark Studio,S21,0,0,0.5
+Warrant,S21,1,0,0.5
+Meticulous,S21,0,0,0.5
+Mentum,S21,0,0,0.5
+Sirka,S21,0,0,0.5
+outloud.ai,S21,0,0,0.5
+Akute Health,S21,0,0,0.5
+Writesonic,S21,0,0,0.5
+Matrubials,S21,0,0,0.5
+The Breakaway,S21,0,0,0.5
+Float,S21,0,0,0.5
+TransAstra Corporation,S21,0,0,0.5
+Coast,S21,0,0,0.5
+HitPay,S21,0,0,0.5
+Floatpays Inc,S21,0,0,0.5
+Bolster,S21,0,0,0.5
+Onfolk,S21,0,0,0.5
+Ancana,S21,0,0,0.5
+Examedi,S21,0,0,0.5
+Mach9,S21,0,0,0.5
+RMFG,S21,0,0,0.5
+Revery AI,S21,0,0,0.5
+Dots 💸,S21,0,0,0.5
+Litnerd,S21,0,0,0.5
+Noloco,S21,0,0,0.5
+Chari,S21,0,0,0.5
+Tenyks,S21,0,0,0.5
+Pillar,S21,0,0,0.5
+Adni,S21,0,0,0.5
+Infina,S21,0,0,0.5
+Telmai,S21,0,0,0.5
+Genomelink,S21,0,0,0.5
+Genuity,S21,0,0,0.5
+Nomod,S21,0,0,0.5
+Onsite Pro,S21,0,0,0.5
+Hudson Labs (formerly Bedrock AI),S21,0,0,0.5
+Aer,S21,1,0,0.5
+Buoyant Aero,S21,0,0,0.5
+Waterplan,S21,0,0,0.5
+Siglo,S21,0,0,0.5
+Filta,S21,0,0,0.5
+Ferveret,S21,0,0,0.5
+Female Invest,S21,0,0,0.5
+Algofi,S21,0,0,0.5
+Humane Genomics,S21,0,0,0.5
+PAYZE,S21,0,0,0.5
+Zuma,S21,0,0,0.5
+Telivy,S21,0,0,0.5
+Dime,S21,0,0,0.5
+Pylon,S21,0,0,0.5
+Infer,S21,0,0,0.5
+bloop,S21,0,0,0.5
+Caire Health,S21,0,0,0.5
+Luable,S21,0,0,0.5
+Nasdisc,S21,1,0,0.5
+Kiwi Biosciences,S21,0,0,0.5
+Filadd,S21,0,0,0.5
+Stownest,S21,0,0,0.5
+Tuli Health,S21,0,0,0.5
+Malga,S21,0,0,0.5
+Kapacity.io,S21,1,0,0.5
+Novatr,S21,0,0,0.5
+Baubap,S21,0,0,0.5
+Shape,S21,0,0,0.5
+Ruth Health,S21,0,0,0.5
+idemeum,S21,0,0,0.5
+Verde,S21,0,0,0.5
+Pandai,S21,0,0,0.5
+Abhi,S21,0,0,0.5
+Suplias,S21,0,0,0.5
+Orderli,S21,0,0,0.5
+Membo,S21,0,0,0.5
+Moving Parts,S21,0,0,0.5
+Byte Kitchen,S21,0,0,0.5
+Sensible Biotechnologies,S21,0,0,0.5
+StrideQ,S21,0,0,0.5
+Storylane,S21,0,0,0.5
+ContraForce,S21,0,0,0.5
+Abatable,S21,0,0,0.5
+Output Biosciences,S21,0,0,0.5
+CellChorus,S21,0,0,0.5
+Atlas,S21,0,0,0.5
+Plai,S21,0,0,0.5
+Hirebolt,S21,0,0,0.5
+Phykos,S21,0,0,0.5
+Therify,S21,0,0,0.5
+Canopi,S21,0,0,0.5
+Crew,S21,0,0,0.5
+Opkit,S21,0,0,0.5
+Mindmesh,S21,0,0,0.5
+Squire.ai,S21,0,0,0.5
+SFA Therapeutics,S21,0,0,0.5
+Birdie,S21,0,0,0.5
+Spoken,S21,0,0,0.5
+Bytebot,S21,0,0,0.5
+BlackOakTV,S21,0,0,0.5
+Adravision,S21,0,0,0.5
+Medium Biosciences,S21,0,0,0.5
+Pactima,S21,0,0,0.5
+Luminate Medical,S21,0,0,0.5
+Protego,S21,0,0,0.5
+Evidence,S21,0,0,0.5
+Sitenna,S21,0,0,0.5
+GamerPay,S21,0,0,0.5
+Talentdrop,S21,0,0,0.5
+VedaBio,S21,0,0,0.5
+Aviator,S21,0,0,0.5
+FirstIgnite,S21,0,0,0.5
+OneShop,S21,0,0,0.5
+Verano Health,S21,1,0,0.5
+Datlo,S21,0,0,0.5
+Café,S21,0,0,0.5
+Quest,S21,0,0,0.5
+Synder,S21,0,0,0.5
+Stepful,S21,0,0,0.5
+Turion Space,S21,0,0,0.5
+Satsuma,S21,1,0,0.5
+Cache,S21,0,0,0.5
+HEO Robotics,S21,0,0,0.5
+Titipku,S21,0,0,0.5
+Ahazou,S21,0,0,0.5
+Charge Robotics,S21,0,0,0.5
+Payflow,S21,0,0,0.5
+Equipt Health,S21,0,0,0.5
+Nash,S21,0,0,0.5
+Lightly,S21,0,0,0.5
+Pide Directo,S21,0,0,0.5
+Amenli,S21,0,0,0.5
+Chipax,S21,0,0,0.5
+Safer Management,S21,0,0,0.5
+Exa,S21,0,0,0.5
+Toku,S21,0,0,0.5
+Beau,S21,0,0,0.5
+Sully.ai,S21,0,0,0.5
+Mecho Autotech,S21,0,0,0.5
+Liv Labs,S21,0,0,0.5
+Revolve Surgical,S21,0,0,0.5
+JABU,S21,0,0,0.5
+Careerist,S21,0,0,0.5
+Serif Health,W22,0,0,0.5
+Instalab,W22,0,0,0.5
+Nira Energy,W22,0,0,0.5
+Andi,W22,0,0,0.5
+Wyvern,W22,0,0,0.5
+Optery,W22,0,0,0.5
+Swades AI,W22,0,0,0.5
+Northwind,W22,0,0,0.5
+Apollo,W22,0,0,0.5
+Spot Health,W22,0,0,0.5
+Uberduck,W22,0,0,0.5
+Arc,W22,0,0,0.5
+Elevate (formerly Bloom),W22,0,0,0.5
+StafBook,W22,0,0,0.5
+Mederva Health,W22,0,0,0.5
+Compra Rápida,W22,0,0,0.5
+GrowthBook,W22,0,0,0.5
+AstroForge,W22,0,0,0.5
+Alfie,W22,1,0,0.5
+Redbird,W22,0,0,0.5
+Agave,W22,0,0,0.5
+Remedial Health,W22,0,0,0.5
+Strac,W22,0,0,0.5
+Pelm,W22,0,0,0.5
+Moots AI,W22,0,0,0.5
+Scout,W22,0,0,0.5
+TYBR Health,W22,0,0,0.5
+LifeAt,W22,0,0,0.5
+Boardcave,W22,0,0,0.5
+Syrona Health,W22,0,0,0.5
+Kapital Bank,W22,0,0,0.5
+Railbird,W22,0,0,0.5
+WorldQL,W22,0,0,0.5
+Sieve,W22,0,0,0.5
+Selia,W22,0,0,0.5
+PolicyFly,W22,0,0,0.5
+Lumina,W22,0,0,0.5
+Flightcontrol,W22,0,0,0.5
+Hubble Network,W22,0,0,0.5
+Trellus,W22,0,0,0.5
+Rebill,W22,0,0,0.5
+Trébol,W22,0,0,0.5
+Peakflo,W22,0,0,0.5
+WeReno,W22,0,0,0.5
+Samos Insurance,W22,0,0,0.5
+Wingback,W22,0,0,0.5
+Rosebud Biosciences,W22,0,0,0.5
+VantedgeAI,W22,0,0,0.5
+Starling,W22,0,0,0.5
+Momento,W22,0,0,0.5
+PromptLoop,W22,0,0,0.5
+Actipulse Neuroscience,W22,0,0,0.5
+Engage Bio,W22,0,0,0.5
+Craniometrix,W22,0,0,0.5
+Shinkei Systems,W22,0,0,0.5
+FlowDeploy,W22,0,0,0.5
+Cherry Recommends,W22,0,0,0.5
+CozmoX AI,W22,0,0,0.5
+VacationHomeRents,W22,0,0,0.5
+Loops,W22,0,0,0.5
+Wagetap,W22,0,0,0.5
+Stably AI,W22,0,0,0.5
+CoffeeAI,W22,0,0,0.5
+Proper,W22,1,0,0.5
+Transfez,W22,0,0,0.5
+Perl Street,W22,0,0,0.5
+Sei,W22,0,0,0.5
+Brown Foods,W22,0,0,0.5
+Nest Genomics,W22,0,0,0.5
+Axross Pte Ltd,W22,0,0,0.5
+Sarus,W22,1,0,0.5
+Blaze,W22,0,0,0.5
+Supertone,W22,0,0,0.5
+Spinach AI,W22,0,0,0.5
+Lifted,W22,0,0,0.5
+Nyckel,W22,0,0,0.5
+Yezza,W22,0,0,0.5
+Pursuit,W22,0,0,0.5
+Fleetzero,W22,0,0,0.5
+Gym Class - by IRL Studios,W22,0,0,0.5
+Skillza,W22,0,0,0.5
+TeamOut,W22,0,0,0.5
+Harmoney,W22,0,0,0.5
+Sekilo,W22,0,0,0.5
+HomeRoom,W22,1,0,0.5
+Seabound,W22,0,0,0.5
+Dynamo AI,W22,0,0,0.5
+Invert,W22,0,0,0.5
+Industrial Next,W22,0,0,0.5
+Onyx Private,W22,0,0,0.5
+Rownd,W22,0,0,0.5
+Vance,W22,0,0,0.5
+Castia,W22,0,0,0.5
+Koala,W22,0,0,0.5
+CUTR,W22,0,0,0.5
+Kaso,W22,0,0,0.5
+JumpWire,W22,1,0,0.5
+Touch and Pay Technologies Limited,W22,0,0,0.5
+Heyfood,W22,0,0,0.5
+Vendoo,W22,0,0,0.5
+Myria,W22,0,0,0.5
+HypaHub,W22,0,0,0.5
+Alixia,W22,0,0,0.5
+Corveus Medical,W22,0,0,0.5
+Instant Labs,W22,0,0,0.5
+Ozone,W22,0,0,0.5
+Miggos,W22,0,0,0.5
+Orca,W22,0,0,0.5
+Shuttle Central,W22,0,0,0.5
+Atlas,W22,0,0,0.5
+Dioptra,W22,0,0,0.5
+Bobidi,W22,0,0,0.5
+Hyperbeam,W22,0,0,0.5
+Viva Labs,W22,0,0,0.5
+Ankr Health,W22,0,0,0.5
+Valari,W22,0,0,0.5
+Whiz,W22,0,0,0.5
+Emigre,W22,0,0,0.5
+UpBanx,W22,0,0,0.5
+Sivi,W22,0,0,0.5
+Fieldproxy,W22,0,0,0.5
+Happl,W22,0,0,0.5
+Unlayer,W22,0,0,0.5
+Pyrls,W22,0,0,0.5
+Complif,W22,0,0,0.5
+Munily,W22,0,0,0.5
+Philippo,W22,0,0,0.5
+Criya,W22,0,0,0.5
+haddock,W22,0,0,0.5
+Fintelite,W22,0,0,0.5
+Cerebrium,W22,0,0,0.5
+Lexter.ai,W22,0,0,0.5
+Oto,W22,0,0,0.5
+Rehook.ai,W22,0,0,0.5
+Versable,W22,0,0,0.5
+Elementary,W22,0,0,0.5
+Agentnoon,W22,0,0,0.5
+Firezone,W22,0,0,0.5
+Phase Biolabs,W22,0,0,0.5
+Lightmeter,W22,0,0,0.5
+MosaicVoice,W22,0,0,0.5
+Creizer,W22,0,0,0.5
+Stock Unlock,W22,0,0,0.5
+LanceDB,W22,0,0,0.5
+Bifrost,W22,0,0,0.5
+Azuki,W22,0,0,0.5
+RDash,W22,0,0,0.5
+Zorba,W22,0,0,0.5
+Beam,W22,0,0,0.5
+Drivingforce,W22,0,0,0.5
+Sophys,W22,0,0,0.5
+Bunkyr,W22,0,0,0.5
+SnapTrade,W22,0,0,0.5
+Armilla AI,W22,0,0,0.5
+Soon,W22,0,0,0.5
+Dart,W22,0,0,0.5
+Castled.io,W22,0,0,0.5
+Palitronica Inc,W22,0,0,0.5
+Emobi,W22,0,0,0.5
+Ole,W22,0,0,0.5
+Cardda,W22,0,0,0.5
+Streak,W22,0,0,0.5
+Bakool,W22,0,0,0.5
+Reforged Labs,W22,0,0,0.5
+Super Send,W22,0,0,0.5
+HOKALI,W22,0,0,0.5
+Axis,W22,0,0,0.5
+Flagright,W22,0,0,0.5
+RedBrick AI,W22,0,0,0.5
+Gauss,W22,0,0,0.5
+T3 Chat (prev. Ping.gg),W22,0,0,0.5
+BharatX,W22,0,0,0.5
+Stackshine,W22,1,0,0.5
+Speechly,W22,1,0,0.5
+Sphere,W22,0,0,0.5
+RecordBook,W22,0,0,0.5
+Magna,W22,0,0,0.5
+IOMETE,W22,0,0,0.5
+SkyLink,W22,0,0,0.5
+Suggestr,W22,0,0,0.5
+Mintlify,W22,0,0,0.5
+Kable,W22,0,0,0.5
+Power to the Brand,W22,0,0,0.5
+PermitFlow,W22,0,0,0.5
+Stairs Financial,W22,0,0,0.5
+NearWave,W22,0,0,0.5
+SALT,W22,0,0,0.5
+IMT Care,W22,0,0,0.5
+Anfin,W22,0,0,0.5
+Siftly,W22,0,0,0.5
+Complete,W22,0,0,0.5
+Plumter,W22,0,0,0.5
+Tuva Health,W22,0,0,0.5
+PayCaddy,W22,0,0,0.5
+digiventures,W22,0,0,0.5
+Velt,W22,0,0,0.5
+Wibond,W22,0,0,0.5
+Eazipay Inc.,W22,0,0,0.5
+Markaz Technologies,W22,0,0,0.5
+Cogram,W22,0,0,0.5
+Enlightra,W22,0,0,0.5
+Toko,W22,0,0,0.5
+Posh,W22,0,0,0.5
+Botin,W22,0,0,0.5
+Sero,W22,0,0,0.5
+Cotera,W22,0,0,0.5
+SpadeWorks,W22,0,0,0.5
+LunaJoy,W22,0,0,0.5
+FinFlx,W22,0,0,0.5
+Curacel,W22,0,0,0.5
+Boya,W22,0,0,0.5
+Kaagaz,W22,0,0,0.5
+Requestly,W22,1,0,0.5
+voize,W22,0,0,0.5
+Livedocs,W22,0,0,0.5
+Tola,W22,0,0,0.5
+PayCrunch,W22,0,0,0.5
+Pluto.markets,W22,0,0,0.5
+Agency,W22,0,0,0.5
+Prembly (formerly Identitypass),W22,0,0,0.5
+Alga Biosciences,W22,0,0,0.5
+"Elphinstone, Inc.",W22,0,0,0.5
+Finnt,W22,0,0,0.5
+Grey,W22,0,0,0.5
+Strong Compute,W22,0,0,0.5
+SubscriptionFlow,W22,0,0,0.5
+Dojah Inc,W22,0,0,0.5
+Lenco,W22,0,0,0.5
+Convoy,W22,0,0,0.5
+Tendo,W22,0,0,0.5
+Fuell,W22,1,0,0.5
+Aklimate,W22,0,0,0.5
+Lovage,W22,0,0,0.5
+Argo,W22,0,0,0.5
+Vendy,W22,0,0,0.5
+"Sendme, Inc",W22,0,0,0.5
+Benson,W22,0,0,0.5
+Blitzllama,W22,0,0,0.5
+Demo Gorilla,W22,0,0,0.5
+Sprites,W22,0,0,0.5
+SmartHelio,W22,0,0,0.5
+Arintra,W22,0,0,0.5
+Hydra,W22,0,0,0.5
+Trackingplan,W22,0,0,0.5
+goodfin,W22,0,0,0.5
+Durioo,W22,0,0,0.5
+Simplifyd Systems,W22,0,0,0.5
+Airwork,W22,0,0,0.5
+Cash Flow Portal,W22,0,0,0.5
+Moni,W22,0,0,0.5
+AntWalk,W22,0,0,0.5
+Nash,W22,0,0,0.5
+Cinder,W22,0,0,0.5
+Partna,W22,0,0,0.5
+BotCity,W22,0,0,0.5
+Take App,W22,0,0,0.5
+Nullstone,W22,0,0,0.5
+Carbon Crusher,W22,0,0,0.5
+Courtyard.io,W22,0,0,0.5
+DimOrder,W22,0,0,0.5
+SaveIN,W22,0,0,0.5
+Material Depot,W22,0,0,0.5
+Duplo,W22,0,0,0.5
+Lifecast,W22,0,0,0.5
+Vimmerse,W22,0,0,0.5
+Broccoli AI,W22,0,0,0.5
+Fello,W22,0,0,0.5
+Rome,W22,0,0,0.5
+Joe,W22,1,0,0.5
+Bemlo,W22,0,0,0.5
+Talentropy.ai,W22,0,0,0.5
+mutable.ai,W22,1,0,0.5
+Kular,W22,0,0,0.5
+Theneo,W22,0,0,0.5
+Torpedo Therapeutics,W22,0,0,0.5
+Andson Biotech,W22,0,0,0.5
+Ponyrun,W22,0,0,0.5
+GPT Builder Tools by Top Road,W22,0,0,0.5
+Brainboard,W22,0,0,0.5
+Numida,W22,0,0,0.5
+PINA,W22,0,0,0.5
+AvairSense,W22,0,0,0.5
+Bracket,W22,1,0,0.5
+Joon Health,W22,0,0,0.5
+Cypher,W22,0,0,0.5
+Vessel,W22,0,0,0.5
+Trueplace,W22,0,0,0.5
+IoTFlows Inc,W22,0,0,0.5
+UNISON,W22,0,0,0.5
+Venue.ink,W22,0,0,0.5
+Nophin,W22,0,0,0.5
+HOAi,W22,1,0,0.5
+Better Opinions,W22,0,0,0.5
+Attain,W22,0,0,0.5
+Quan,W22,0,0,0.5
+SNAB,W22,0,0,0.5
+Amal Invest,W22,0,0,0.5
+Topship,W22,0,0,0.5
+Argument Computer Corporation,W22,0,0,0.5
+PropelAuth,W22,0,0,0.5
+Fogbender,W22,0,0,0.5
+Spade,W22,0,0,0.5
+Jamsocket,W22,0,0,0.5
+Decent,W22,0,0,0.5
+SOTERI SKIN,W22,0,0,0.5
+Status,W22,0,0,0.5
+Unsaddl,W22,0,0,0.5
+QUIK,W22,0,0,0.5
+Clupp,W22,0,0,0.5
+Vobi,W22,0,0,0.5
+Sendo,W22,0,0,0.5
+ngrow.ai,W22,0,0,0.5
+Rider,W22,1,0,0.5
+Shaped,W22,0,0,0.5
+Winter,W22,1,0,0.5
+amiloz,W22,0,0,0.5
+Float Health,W22,0,0,0.5
+Ploomber,W22,0,0,0.5
+GoJom,W22,0,0,0.5
+yhangry,W22,0,0,0.5
+Fleek,W22,0,0,0.5
+Arpari,W22,0,0,0.5
+Verse,W22,0,0,0.5
+Rally UXR,W22,0,0,0.5
+RTHM,W22,0,0,0.5
+Unravel Carbon,W22,0,0,0.5
+Tuesday,W22,0,0,0.5
+Humand,W22,0,0,0.5
+WANTD,W22,0,0,0.5
+Glow Energy,W22,1,0,0.5
+Workflow86,W22,0,0,0.5
+Marathon Education,W22,0,0,0.5
+Codec,W22,0,0,0.5
+Mahaana Wealth,W22,0,0,0.5
+Avocademy,W22,0,0,0.5
+Plover Parametrics,W22,0,0,0.5
+Finku,W22,0,0,0.5
+AYC Fund,W22,0,0,0.5
+Koko,W22,0,0,0.5
+Anja Health,W22,0,0,0.5
+Reviving Mind,W22,0,0,0.5
+Heptabase,W22,0,0,0.5
+Verdn,W22,0,0,0.5
+Darsel,W22,0,0,0.5
+The Ankler,W22,0,0,0.5
+Pigeon,W22,0,0,0.5
+Cashmere,W22,0,0,0.5
+Netmaker,W22,0,0,0.5
+Olympian Motors,W22,0,0,0.5
+GIMO,W22,0,0,0.5
+Nara,W22,1,0,0.5
+Powerhouse AI,W22,0,0,0.5
+Circular,W22,0,0,0.5
+TAI,W22,1,0,0.5
+Query Vary,W22,0,0,0.5
+Trusty,W22,0,0,0.5
+Impossible Metals,W22,0,0,0.5
+Dealls – Jobs & Mentoring,W22,0,0,0.5
+Cellbyte,W22,0,0,0.5
+GoSats,W22,0,0,0.5
+Poko,W22,0,0,0.5
+OffBeast,W22,0,0,0.5
+AirMyne,W22,0,0,0.5
+Cinapse,W22,0,0,0.5
+"Origami Therapeutics, Inc.",W22,0,0,0.5
+GovDash,W22,0,0,0.5
+Beyond Aero,W22,0,0,0.5
+Pina Earth,W22,0,0,0.5
+KorrAI,W22,0,0,0.5
+Revoy,W22,0,0,0.5
+EasyCode,W22,0,0,0.5
+Cofactr,W22,0,0,0.5
+Powerdocs,W22,0,0,0.5
+beU delivery,W22,0,0,0.5
+Pantore Pay,W22,0,0,0.5
+HippoBuild,W22,0,0,0.5
+Karate Labs,W22,0,0,0.5
+Vecindario,W22,0,0,0.5
+Alima,W22,0,0,0.5
+Flike,W22,0,0,0.5
+Finnix,W22,0,0,0.5
+Phoenix Hydrogen,W22,0,0,0.5
+AiSupervision,W22,0,0,0.5
+Eventual,W22,0,0,0.5
+Jutsoo,W22,0,0,0.5
+Seis,W22,0,0,0.5
+Onboard.io,W22,0,0,0.5
+Fresh Factory,W22,0,0,0.5
+Remi,W22,0,0,0.5
+CrediBook,W22,0,0,0.5
+NFTScoring,W22,0,0,0.5
+Mono,W22,0,0,0.5
+Lizza,W22,0,0,0.5
+Reality Defender,W22,0,0,0.5
+Massdriver,W22,0,0,0.5
+TradeX,W22,0,0,0.5
+WhiteLab Genomics,W22,0,0,0.5
+BBy,W22,0,0,0.5
+SimpleHash,W22,1,0,0.5
+Emerge Career,S22,0,0,0.5
+Keylika,S22,0,0,0.5
+SilkChart,S22,0,0,0.5
+TigerEye,S22,0,0,0.5
+Medplum,S22,0,0,0.5
+Eugit Therapeutics,S22,0,0,0.5
+Pana,S22,0,0,0.5
+Poly,S22,0,0,0.5
+Albiware Inc.,S22,0,0,0.5
+Layerup,S22,0,0,0.5
+Clinikally,S22,0,0,0.5
+Cisterna Biologics,S22,0,0,0.5
+Banabo,S22,0,0,0.5
+Wolfia,S22,0,0,0.5
+Instant,S22,0,0,0.5
+HyperDX,S22,1,0,0.5
+Magic,S22,0,0,0.5
+Weltio,S22,0,0,0.5
+Chordio,S22,0,0,0.5
+Stream,S22,0,0,0.5
+Paces,S22,0,0,0.5
+Denormalized,S22,0,0,0.5
+Airtrain AI,S22,0,0,0.5
+SolStar,S22,0,0,0.5
+Elessar,S22,0,0,0.5
+Mercator,S22,0,0,0.5
+Julius,S22,0,0,0.5
+Ciro,S22,0,0,0.5
+Dialect,S22,0,0,0.5
+Birch Biosciences,S22,0,0,0.5
+Penguin AI,S22,0,0,0.5
+Alma,S22,0,0,0.5
+Truva,S22,0,0,0.5
+SigmaMind AI,S22,0,0,0.5
+Versa,S22,0,0,0.5
+Two Dots,S22,0,0,0.5
+Stackup,S22,0,0,0.5
+Superpowered AI,S22,0,0,0.5
+Chariot,S22,0,0,0.5
+Makeasite,S22,0,0,0.5
+Dittofeed,S22,0,0,0.5
+Tailor,S22,0,0,0.5
+Devyce,S22,0,0,0.5
+Bunting Labs,S22,0,0,0.5
+Pasito,S22,0,0,0.5
+Ruleset,S22,0,0,0.5
+erad,S22,0,0,0.5
+Blitz,S22,0,0,0.5
+Cerrion,S22,0,0,0.5
+Alterya,S22,1,0,0.5
+TrueBiz,S22,0,0,0.5
+Boundo,S22,0,0,0.5
+CustomerOS,S22,0,0,0.5
+Coupl,S22,0,0,0.5
+ECSA,S22,0,0,0.5
+ilumadata,S22,0,0,0.5
+Moneco,S22,0,0,0.5
+Champ,S22,0,0,0.5
+BricksAI,S22,0,0,0.5
+trebu,S22,0,0,0.5
+Serinus Biosciences,S22,0,0,0.5
+Dr. Treat,S22,0,0,0.5
+Array Labs,S22,0,0,0.5
+Fetii,S22,0,0,0.5
+Integration Labs,S22,0,0,0.5
+Craze,S22,0,0,0.5
+BlueHill Payments,S22,0,0,0.5
+Paragon AI,S22,0,0,0.5
+Boostly,S22,0,0,0.5
+EthosX,S22,0,0,0.5
+Ballerine,S22,0,0,0.5
+NuMind,S22,0,0,0.5
+Signatur Biosciences,S22,0,0,0.5
+Delegasi,S22,0,0,0.5
+Lyra,S22,0,0,0.5
+Novig,S22,0,0,0.5
+Sunlight,S22,0,0,0.5
+IvyCheck,S22,0,0,0.5
+Voltic,S22,0,0,0.5
+Tranch,S22,1,0,0.5
+Disclo,S22,0,0,0.5
+ALT TEX,S22,0,0,0.5
+Bridgecard,S22,0,0,0.5
+Overwatch,S22,0,0,0.5
+Blee,S22,0,0,0.5
+Notebook Labs,S22,0,0,0.5
+Stellar,S22,0,0,0.5
+CodeCrafters,S22,0,0,0.5
+Cashboard,S22,0,0,0.5
+Raven,S22,0,0,0.5
+Seaflight Technologies,S22,0,0,0.5
+Activepieces,S22,0,0,0.5
+Windmill,S22,0,0,0.5
+Capix,S22,0,0,0.5
+Gullak Money,S22,0,0,0.5
+Popsy,S22,0,0,0.5
+Rio,S22,0,0,0.5
+Juicebox,S22,0,0,0.5
+Evoly,S22,0,0,0.5
+Apply Design,S22,0,0,0.5
+Tank Payments,S22,0,0,0.5
+Illuminant Surgical,S22,0,0,0.5
+Maverick Metals,S22,0,0,0.5
+Phind,S22,0,0,0.5
+Malama Health,S22,0,0,0.5
+Ten Lives,S22,0,0,0.5
+Payload,S22,1,0,0.5
+Hype,S22,0,0,0.5
+Aragorn AI,S22,0,0,0.5
+Ordinary Seafood,S22,0,0,0.5
+Pivot,S22,0,0,0.5
+Namecard.ai,S22,0,0,0.5
+Flair Labs,S22,0,0,0.5
+Slauth.io,S22,0,0,0.5
+BiggerPicture,S22,0,0,0.5
+Zapi,S22,0,0,0.5
+Slidely AI,S22,0,0,0.5
+Typewise,S22,0,0,0.5
+NewsCatcher,S22,0,0,0.5
+100x,S22,0,0,0.5
+Pulppo,S22,0,0,0.5
+Provision,S22,0,0,0.5
+Sytex,S22,0,0,0.5
+Thera,S22,0,0,0.5
+Shipmates,S22,0,0,0.5
+Neosync,S22,0,0,0.5
+Zoltar Labs,S22,0,0,0.5
+Peoplebox,S22,0,0,0.5
+Airhart Aeronautics,S22,0,0,0.5
+Bitstack,S22,0,0,0.5
+Coris,S22,0,0,0.5
+Hedgehog,S22,0,0,0.5
+Mintplex Labs,S22,0,0,0.5
+Latent Space,S22,0,0,0.5
+AviaryAI,S22,0,0,0.5
+Diversion,S22,0,0,0.5
+Manatee,S22,0,0,0.5
+Pluralith,S22,0,0,0.5
+FlyCode,S22,0,0,0.5
+Maya Labs,S22,0,0,0.5
+Chowdeck,S22,0,0,0.5
+Garage,S22,0,0,0.5
+iollo,S22,0,0,0.5
+Aurelian,S22,0,0,0.5
+Metriport,S22,0,0,0.5
+Fini,S22,0,0,0.5
+Cobbery,S22,0,0,0.5
+Grai,S22,0,0,0.5
+Feather,S22,0,0,0.5
+Artemis Search,S22,0,0,0.5
+Argovox,S22,0,0,0.5
+Accountable,S22,0,0,0.5
+Plutto,S22,0,0,0.5
+Payfura,S22,0,0,0.5
+Anchor,S22,0,0,0.5
+Kombo,S22,0,0,0.5
+Unthread,S22,0,0,0.5
+Quindar,S22,0,0,0.5
+Ekho,S22,0,0,0.5
+Blacktop Hoops by Vinci Games,S22,0,0,0.5
+Wand Solar,S22,0,0,0.5
+Roforco,S22,0,0,0.5
+AiPrise,S22,0,0,0.5
+CompUp,S22,0,0,0.5
+Trendex - We Tokenize Talent,S22,0,0,0.5
+Lamin,S22,0,0,0.5
+nsave,S22,0,0,0.5
+Relay Health,S22,0,0,0.5
+Relate,S22,0,0,0.5
+Findly,S22,0,0,0.5
+Patika,S22,0,0,0.5
+HOMLI,S22,0,0,0.5
+KemNet,S22,0,0,0.5
+PrimeVault,S22,0,0,0.5
+Hero,S22,0,0,0.5
+Avina,S22,0,0,0.5
+Invofox,S22,0,0,0.5
+TypeLess,S22,0,0,0.5
+Sunpia,S22,0,0,0.5
+FoodCourt,S22,0,0,0.5
+Drip,S22,0,0,0.5
+Solum Health,S22,0,0,0.5
+Firecrawl,S22,0,0,0.5
+UpLink,S22,1,0,0.5
+Caddie AI,S22,0,0,0.5
+Sonnet,S22,0,0,0.5
+Levers,S22,0,0,0.5
+Jasmine Energy,S22,0,0,0.5
+Almond,S22,0,0,0.5
+Drahim 💰,S22,0,0,0.5
+Krave Mart,S22,0,0,0.5
+Oneleet,S22,0,0,0.5
+autone,S22,0,0,0.5
+Entvin,S22,0,0,0.5
+Wondercraft,S22,0,0,0.5
+Blockscope,S22,0,0,0.5
+Relevium Medical,S22,0,0,0.5
+Lancey,S22,0,0,0.5
+Jamble,S22,0,0,0.5
+Monterey AI,S22,1,0,0.5
+uwi,S22,0,0,0.5
+Slingshot,S22,0,0,0.5
+MovingLake,S22,0,0,0.5
+Pump.co,S22,0,0,0.5
+Taro,S22,0,0,0.5
+Knowtex,S22,0,0,0.5
+Sculpt,S22,0,0,0.5
+AlgoTest,S22,0,0,0.5
+REVER,S22,0,0,0.5
+Vizzly,S22,1,0,0.5
+Velontra,S22,0,0,0.5
+Kashin,S22,0,0,0.5
+Delfino AI,S22,0,0,0.5
+Shelf,S22,0,0,0.5
+CAPSULE,S22,0,0,0.5
+Kamion,S22,0,0,0.5
+InVision Medical Technology,S22,0,0,0.5
+Cambio,S22,0,0,0.5
+Aldara,S22,0,0,0.5
+Axle,S22,0,0,0.5
+Lotus,S22,0,0,0.5
+Landeed,S22,0,0,0.5
+Cone,S22,0,0,0.5
+Intuned,S22,0,0,0.5
+AccessOwl,S22,0,0,0.5
+Coverage Cat,S22,0,0,0.5
+Integrated Reasoning,S22,0,0,0.5
+Pivo Technology Inc,S22,0,0,0.5
+Guardian Bio,S22,0,0,0.5
+Dev Tools AI,S22,0,0,0.5
+Ping,S22,0,0,0.5
+Materee,S22,0,0,0.5
+Morf Health,S22,0,0,0.5
+Polymath Robotics,S22,0,0,0.5

@@ -1,0 +1,11 @@
+name,batch,true_label,prediction,confidence
+Spoken,S21,0,1,0.95
+Sarus,W22,1,1,0.95
+Pandai,S21,0,1,0.85
+R.care,W21,0,1,0.75
+Ahazou,S21,0,1,0.85
+Reality Defender,W22,0,1,0.95
+Multiverse,W20,0,0,0.5
+Finantier,W21,0,0,0.5
+Trendex - We Tokenize Talent,S22,0,0,0.5
+Livedocs,W22,0,0,0.5
